@@ -68,6 +68,7 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
                   href={child.href}
                   role="menuitem"
                   className="mobile-page-sub"
+                  aria-current={child.id === current ? "page" : undefined}
                   onClick={() => setOpen(false)}
                 >
                   {child.label}

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { MobilePageMenu } from "@/components/MobilePageMenu";
 import { SiteNav } from "@/components/SiteNav";
 import { scrollActivePanel, scrollToCurrentHash } from "@/lib/scrollToHash";
+import type { SiteNavId } from "@/lib/siteNav";
 
 export type TabItem = {
   id: string;
@@ -34,7 +35,7 @@ function tabForHash(hash: string, ids: string[]) {
 }
 
 type TabViewProps = {
-  current: "directory" | "comparison";
+  current: SiteNavId;
   header: ReactNode;
   tabs: TabItem[];
   label: string;

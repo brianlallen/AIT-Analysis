@@ -1,0 +1,122 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { BulletList } from "@/components/BulletList";
+import { ComparisonProfile } from "@/components/ComparisonProfile";
+import { DataTable } from "@/components/DataTable";
+import { Section } from "@/components/Section";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteLinks } from "@/components/SiteLinks";
+import { TabView } from "@/components/TabView";
+import { comparisonContent } from "@/lib/comparisonContent";
+import { getPlatformReport, isPlatformId, PLATFORM_REPORTS } from "@/lib/platformReports";
+
+type PlatformPageProps = {
+  params: Promise<{ id: string }>;
+};
+
+export function generateStaticParams() {
+  return PLATFORM_REPORTS.map((platform) => ({ id: platform.id }));
+}
+
+export async function generateMetadata({ params }: PlatformPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const data = getPlatformReport(id);
+  return { title: data?.report.title ?? "Platform report" };
+}
+
+export default async function PlatformPage({ params }: PlatformPageProps) {
+  const { id } = await params;
+  if (!isPlatformId(id)) notFound();
+  const data = getPlatformReport(id);
+  if (!data) notFound();
+
+  const { report, profile, glance, strategic, references } = data;
+
+  return (
+    <TabView
+      current={report.id}
+      mainClassName="cmp"
+      header={
+        <SiteHeader
+          eyebrow="All platforms - US"
+          title={report.title}
+          subtitle={profile.strategy[0]}
+          meta={comparisonContent.meta}
+        />
+      }
+      label={`${report.label} sections`}
+      tabs={[
+        {
+          id: "profile",
+          label: "Profile",
+          content: <ComparisonProfile profile={profile} />,
+        },
+        {
+          id: "glance",
+          label: "At a glance",
+          content: (
+            <Section className="glancewrap" headingId="glance" title="At a glance">
+              <DataTable
+                className="glance"
+                headers={["Platform", "Official site(s)", "Headquarters", "CEO", "Founded", "Employees / network"]}
+                rows={[[
+                  glance.platform,
+                  <SiteLinks key={glance.platform} sites={glance.sites} newTab={false} />,
+                  glance.headquarters,
+                  glance.ceo,
+                  glance.founded,
+                  glance.employees,
+                ]]}
+              />
+            </Section>
+          ),
+        },
+        {
+          id: "strategy",
+          label: "Strategy",
+          content: (
+            <Section className="platform" headingId="strategic" title="Strategic comparison">
+              <DataTable
+                className="strat"
+                headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
+                rows={[[
+                  strategic.platform,
+                  strategic.sourcing,
+                  strategic.differentiator,
+                  strategic.valuation,
+                  strategic.shift,
+                ]]}
+              />
+            </Section>
+          ),
+        },
+        {
+          id: "references",
+          label: "References",
+          content: (
+            <Section headingId="refs" title="References">
+              <DataTable
+                className="refs-table"
+                headers={["#", "Title", "Source", "Date", "Link"]}
+                cellClassNames={["num", undefined, undefined, undefined, "url"]}
+                rows={references.map((row) => [
+                  row.number,
+                  row.title,
+                  row.source,
+                  row.date,
+                  <a key={row.number} href={row.href}>
+                    {row.label}
+                  </a>,
+                ])}
+              />
+              <p className="footer-note">{comparisonContent.footer}</p>
+              <p className="backlink">
+                <a href="/comparison">← Back to the five-platform comparison</a>
+              </p>
+            </Section>
+          ),
+        },
+      ]}
+    />
+  );
+}

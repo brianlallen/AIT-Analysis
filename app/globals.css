@@ -160,6 +160,15 @@ a:hover { text-decoration: underline; }
   background: var(--accent-soft);
   color: var(--accent);
 }
+.site-nav a.is-parent {
+  color: var(--accent);
+  font-weight: 650;
+}
+.site-nav-sub a[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 650;
+}
 
 .tab-bar-wrap {
   grid-column: 2;
