@@ -7,6 +7,7 @@ import { PageFooter } from "@/components/PageFooter";
 import { RefCards } from "@/components/RefCards";
 import { Section } from "@/components/Section";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SiteShell } from "@/components/SiteShell";
 import { SiteLinks } from "@/components/SiteLinks";
 import { StateBarChart } from "@/components/StateBarChart";
 import { TabView } from "@/components/TabView";
@@ -20,9 +21,8 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <SiteShell current="directory">
       <SiteHeader
-        current="directory"
         eyebrow="US AI training platforms"
         title={directoryContent.title}
         subtitle={directoryContent.summary}
@@ -136,6 +136,6 @@ export default function Page() {
           ]}
         />
       </main>
-    </>
+    </SiteShell>
   );
 }

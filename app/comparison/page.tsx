@@ -4,6 +4,7 @@ import { CompanySwitcher } from "@/components/CompanySwitcher";
 import { DataTable } from "@/components/DataTable";
 import { Section } from "@/components/Section";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SiteShell } from "@/components/SiteShell";
 import { SiteLinks } from "@/components/SiteLinks";
 import { TabView } from "@/components/TabView";
 import { Toc } from "@/components/Toc";
@@ -15,9 +16,8 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
+    <SiteShell current="comparison">
       <SiteHeader
-        current="comparison"
         eyebrow="Five-platform comparison"
         title={comparisonContent.heading}
         subtitle={comparisonContent.subtitle}
@@ -129,6 +129,6 @@ export default function Page() {
           ]}
         />
       </main>
-    </>
+    </SiteShell>
   );
 }
