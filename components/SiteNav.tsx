@@ -1,26 +1,46 @@
+"use client";
+
 import { isDirectorySection, SITE_NAV, type SiteNavId } from "@/lib/siteNav";
+import { usePlatformNavExpanded } from "@/lib/platformNavCollapse";
 
 type SiteNavProps = {
   current: SiteNavId;
 };
 
 export function SiteNav({ current }: SiteNavProps) {
+  const { expanded, toggle } = usePlatformNavExpanded();
+
   return (
     <nav className="site-nav" aria-label="Site pages">
       {SITE_NAV.map((item) => {
         const children = item.children ?? [];
         const parentCurrent = current === item.id;
+        const groupActive = item.id === "directory" && isDirectorySection(current);
         return (
           <div className="site-nav-group" key={item.id}>
-            <a
-              href={item.href}
-              aria-current={parentCurrent ? "page" : undefined}
-              className={!parentCurrent && item.id === "directory" && isDirectorySection(current) ? "is-parent" : undefined}
-            >
-              {item.label}
-            </a>
-            {children.length > 0 ? (
-              <div className="site-nav-sub">
+            <div className="site-nav-parent">
+              <a
+                href={item.href}
+                aria-current={parentCurrent ? "page" : undefined}
+                className={!parentCurrent && groupActive ? "is-parent" : undefined}
+              >
+                {item.label}
+              </a>
+              {children.length > 0 ? (
+                <button
+                  type="button"
+                  className="site-nav-toggle"
+                  aria-expanded={expanded}
+                  aria-controls="site-nav-platforms"
+                  aria-label={expanded ? "Collapse platform list" : "Expand platform list"}
+                  onClick={toggle}
+                >
+                  <span className="site-nav-chevron" aria-hidden="true" />
+                </button>
+              ) : null}
+            </div>
+            {children.length > 0 && expanded ? (
+              <div className="site-nav-sub" id="site-nav-platforms">
                 {children.map((child) => (
                   <a
                     key={child.href}

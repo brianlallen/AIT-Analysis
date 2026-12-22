@@ -134,6 +134,45 @@ a:hover { text-decoration: underline; }
   flex-direction: column;
   gap: 4px;
 }
+.site-nav-parent,
+.mobile-page-parent {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.site-nav-parent a,
+.mobile-page-parent a {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.site-nav-toggle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.site-nav-toggle:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.site-nav-chevron {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform 0.15s ease;
+}
+.site-nav-toggle[aria-expanded="false"] .site-nav-chevron {
+  transform: rotate(-90deg);
+}
 .site-nav-sub {
   display: flex;
   flex-direction: column;
@@ -483,7 +522,12 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     color: var(--accent);
     font-weight: 650;
   }
-  .mobile-page-group {
+  .mobile-page-list a.is-parent {
+    color: var(--accent);
+    font-weight: 650;
+  }
+  .mobile-page-group,
+  #mobile-nav-platforms {
     display: flex;
     flex-direction: column;
     gap: 4px;

@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
-import { SITE_NAV, siteNavLabel, type SiteNavId } from "@/lib/siteNav";
+import { isDirectorySection, SITE_NAV, siteNavLabel, type SiteNavId } from "@/lib/siteNav";
+import { usePlatformNavExpanded } from "@/lib/platformNavCollapse";
 
 type MobilePageMenuProps = {
   current: SiteNavId;
@@ -13,6 +14,7 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuId = useId();
   const currentLabel = siteNavLabel(current);
+  const { expanded, toggle } = usePlatformNavExpanded();
 
   useEffect(() => {
     if (!open) return;
@@ -59,26 +61,45 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
         <div className="mobile-page-list" id={menuId} role="menu">
           {SITE_NAV.map((item) => (
             <div className="mobile-page-group" key={item.id}>
-              <a
-                href={item.href}
-                role="menuitem"
-                aria-current={item.id === current ? "page" : undefined}
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </a>
-              {(item.children ?? []).map((child) => (
+              <div className="mobile-page-parent">
                 <a
-                  key={child.href}
-                  href={child.href}
+                  href={item.href}
                   role="menuitem"
-                  className="mobile-page-sub"
-                  aria-current={child.id === current ? "page" : undefined}
+                  aria-current={item.id === current ? "page" : undefined}
+                  className={item.id !== current && item.id === "directory" && isDirectorySection(current) ? "is-parent" : undefined}
                   onClick={() => setOpen(false)}
                 >
-                  {child.label}
+                  {item.label}
                 </a>
-              ))}
+                {(item.children ?? []).length > 0 ? (
+                  <button
+                    type="button"
+                    className="site-nav-toggle"
+                    aria-expanded={expanded}
+                    aria-controls="mobile-nav-platforms"
+                    aria-label={expanded ? "Collapse platform list" : "Expand platform list"}
+                    onClick={toggle}
+                  >
+                    <span className="site-nav-chevron" aria-hidden="true" />
+                  </button>
+                ) : null}
+              </div>
+              {expanded && (item.children ?? []).length > 0 ? (
+                <div id="mobile-nav-platforms">
+                  {(item.children ?? []).map((child) => (
+                    <a
+                      key={child.href}
+                      href={child.href}
+                      role="menuitem"
+                      className="mobile-page-sub"
+                      aria-current={child.id === current ? "page" : undefined}
+                      onClick={() => setOpen(false)}
+                    >
+                      {child.label}
+                    </a>
+                  ))}
+                </div>
+              ) : null}
             </div>
           ))}
         </div>
