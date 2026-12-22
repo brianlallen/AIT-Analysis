@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { PlatformName } from "@/components/PlatformName";
 import { SiteLinks } from "@/components/SiteLinks";
 import { directoryData, type Platform } from "@/lib/platforms";
 
@@ -203,7 +204,7 @@ export function DirectoryTable() {
             {list.map((platform, index) => (
               <tr key={platform.name}>
                 <td data-label="#">{index + 1}</td>
-                <td data-label="Platform (sub-platforms)">{platform.name}</td>
+                <td data-label="Platform (sub-platforms)"><PlatformName name={platform.name} /></td>
                 <td data-label="Website">
                   <SiteLinks sites={platform.sites} />
                 </td>

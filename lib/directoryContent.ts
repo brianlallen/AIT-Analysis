@@ -88,7 +88,7 @@ export const directoryContent = {
       }
     ]
   },
-  "californiaCaption": "26 platforms. The five platforms from the earlier comparison come first, then the others, San Francisco before other California cities.",
+  "californiaCaption": "26 platforms. The five platforms from the Strategic comparison come first, then the others, San Francisco before other California cities.",
   "californiaCityNote": "By city: San Francisco 20; Mountain View 2 (Deccan AI, Bespoke Labs); San Jose 1 (iMerit); Sunnyvale 1 (Collinear AI); Santa Clara 1 (Deepen AI); San Francisco Bay Area 1 (Datasaur, exact city not stated).",
   "masterCaption": "Use the switch to show all US platforms, only California, or only other US states. Filter by state, sort, or search. Click a column heading to sort by that column.",
   "nonCaliforniaCaption": "10 platforms across five states.",

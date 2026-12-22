@@ -39,9 +39,9 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
       header={
         <SiteHeader
           eyebrow="All platforms - US"
-          title={report.title}
+          title={report.label}
           subtitle={profile.strategy[0]}
-          meta={comparisonContent.meta}
+          meta="Platform report · Researched December 21, 2026"
         />
       }
       label={`${report.label} sections`}
@@ -49,7 +49,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
         {
           id: "profile",
           label: "Profile",
-          content: <ComparisonProfile profile={profile} />,
+          content: <ComparisonProfile profile={profile} heading={report.label} />,
         },
         {
           id: "glance",
@@ -75,19 +75,24 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           id: "strategy",
           label: "Strategy",
           content: (
-            <Section className="platform" headingId="strategic" title="Strategic comparison">
-              <DataTable
-                className="strat"
-                headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
-                rows={[[
-                  strategic.platform,
-                  strategic.sourcing,
-                  strategic.differentiator,
-                  strategic.valuation,
-                  strategic.shift,
-                ]]}
-              />
-            </Section>
+            <>
+              <Section className="platform" headingId="strategy" title="Strategy">
+                <BulletList items={profile.strategy} />
+              </Section>
+              <Section className="platform" headingId="strategic" title="Strategic comparison">
+                <DataTable
+                  className="strat"
+                  headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
+                  rows={[[
+                    strategic.platform,
+                    strategic.sourcing,
+                    strategic.differentiator,
+                    strategic.valuation,
+                    strategic.shift,
+                  ]]}
+                />
+              </Section>
+            </>
           ),
         },
         {

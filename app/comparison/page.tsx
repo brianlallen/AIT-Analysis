@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BulletList } from "@/components/BulletList";
 import { DataTable } from "@/components/DataTable";
 import { Section } from "@/components/Section";
+import { PlatformName } from "@/components/PlatformName";
 import { SiteHeader } from "@/components/SiteHeader";
 import { TabView } from "@/components/TabView";
 import { comparisonContent } from "@/lib/comparisonContent";
@@ -20,7 +21,7 @@ export default function Page() {
           eyebrow="Strategic comparison"
           title={comparisonContent.heading}
           subtitle={comparisonContent.subtitle}
-          meta={`${comparisonContent.names} · ${comparisonContent.meta}`}
+          meta={`${comparisonContent.names} · Strategic comparison · Researched December 21, 2026`}
         />
       }
       label="Strategic comparison"
@@ -30,12 +31,17 @@ export default function Page() {
           label: "Strategy",
           content: (
             <>
+              <Section headingId="overview" title="Overview">
+                {comparisonContent.overview.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </Section>
               <Section className="platform" headingId="strategic" title="Strategic comparison">
                 <DataTable
                   className="strat"
                   headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
                   rows={comparisonContent.strategic.rows.map((row) => [
-                    row.platform,
+                    <PlatformName key={row.platform} name={row.platform} />,
                     row.sourcing,
                     row.differentiator,
                     row.valuation,
@@ -57,7 +63,7 @@ export default function Page() {
                 </div>
                 <BulletList items={comparisonContent.caveats.items} />
                 <p className="backlink">
-                  <a href="/">← Back to the US platforms directory</a>
+                  <a href="/">← Back to All platforms - US</a>
                 </p>
               </Section>
             </>

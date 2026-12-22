@@ -4,6 +4,7 @@ import { DataTable } from "@/components/DataTable";
 import { DirectoryTable } from "@/components/DirectoryTable";
 import { MetricCards } from "@/components/MetricCards";
 import { PageFooter } from "@/components/PageFooter";
+import { PlatformName } from "@/components/PlatformName";
 import { RefCards } from "@/components/RefCards";
 import { Section } from "@/components/Section";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -42,9 +43,7 @@ export default function Page() {
                   <p>{directoryContent.overview.scope}</p>
                   <Toc items={directoryContent.overview.toc} />
                   <p className="cmp-link">
-                    Also available: the <a href="/comparison">AI training data platforms comparison</a> covering Handshake,
-                    Mercor, AfterQuery, Scale AI (Outlier, Remotasks) and Surge AI (DataAnnotation): websites, headquarters, CEO,
-                    founding year, employees, strategy and references.
+                    Also available: the <a href="/comparison">Strategic comparison</a> of Handshake, Mercor, AfterQuery, Scale AI (Outlier, Remotasks) and Surge AI (DataAnnotation). Each platform&apos;s profile is under All platforms - US.
                   </p>
                 </Section>
               ),
@@ -62,7 +61,7 @@ export default function Page() {
                     headers={["#", "Platform (sub-platforms)", "Official website", "California city", "Founded", "Core focus / model"]}
                     rows={directoryData.ca.map((platform, index) => [
                       index + 1,
-                      platform.name,
+                      <PlatformName key={platform.name} name={platform.name} />,
                       <SiteLinks key={platform.name} sites={platform.sites} />,
                       platform.city,
                       platform.founded,
@@ -91,7 +90,7 @@ export default function Page() {
                     headers={["State", "Platform", "HQ city", "Website", "Founded", "Core focus / model"]}
                     rows={directoryData.other.map((platform) => [
                       directoryData.stateNames[platform.state],
-                      platform.name,
+                      <PlatformName key={platform.name} name={platform.name} />,
                       platform.city,
                       <SiteLinks key={platform.name} sites={platform.sites} />,
                       platform.founded,

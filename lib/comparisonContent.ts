@@ -1,8 +1,8 @@
 export const comparisonContent = {
-  "title": "AI training data platforms comparison",
+  "title": "Strategic comparison",
   "heading": "AI training data platforms",
   "names": "Handshake, Mercor, AfterQuery, Scale AI, Surge AI",
-  "subtitle": "Company profiles for five platforms that supply human expert data, evaluations and reinforcement-learning environments to AI labs.",
+  "subtitle": "How Handshake, Mercor, AfterQuery, Scale AI and Surge AI differ in expert sourcing, positioning, valuation and recent strategic shifts.",
   "meta": "Comparison report · Researched December 21, 2026",
   "overview": [
     "All five companies sell expert human judgment to frontier AI labs: supervised fine-tuning (SFT) data, reinforcement learning from human feedback (RLHF), evaluations, and increasingly reinforcement-learning (RL) environments for agents. They differ in where their experts come from. Handshake draws on its university career network, Mercor runs a large contractor marketplace screened by AI interviews, AfterQuery positions itself as a research lab with in-house validation tooling, Scale AI runs the Outlier and Remotasks contributor platforms, and Surge AI recruits through its DataAnnotation subsidiary and has stayed bootstrapped.",

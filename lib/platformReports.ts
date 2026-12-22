@@ -61,9 +61,9 @@ export function getPlatformReport(id: string) {
   const profile = comparisonContent.platforms.find((platform) => platform.id === report.id);
   const glance = comparisonContent.glance.find((row) => row.platform === report.glancePlatform);
   const strategic = comparisonContent.strategic.rows.find((row) => row.platform === report.strategicPlatform);
-  const references = comparisonContent.references.filter((row) =>
-    (report.referenceNumbers as readonly string[]).includes(row.number),
-  );
+  const references = comparisonContent.references
+    .filter((row) => (report.referenceNumbers as readonly string[]).includes(row.number))
+    .map((row, index) => ({ ...row, number: String(index + 1) }));
 
   if (!profile || !glance || !strategic) return null;
 
