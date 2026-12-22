@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ComparisonProfile } from "@/components/ComparisonProfile";
 import type { RichPart } from "@/components/RichText";
+import { scrollToCurrentHash } from "@/lib/scrollToHash";
 
 type Profile = {
   id: string;
@@ -35,6 +36,13 @@ export function CompanySwitcher({ profiles }: { profiles: readonly Profile[] }) 
     window.addEventListener("hashchange", applyHash);
     return () => window.removeEventListener("hashchange", applyHash);
   }, [profiles]);
+
+  useEffect(() => {
+    const hash = window.location.hash.replace("#", "");
+    if (hash !== active) return;
+    const frame = requestAnimationFrame(() => scrollToCurrentHash());
+    return () => cancelAnimationFrame(frame);
+  }, [active]);
 
   return (
     <div className="company-switcher">

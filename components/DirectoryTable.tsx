@@ -202,17 +202,17 @@ export function DirectoryTable() {
           <tbody id="masterBody">
             {list.map((platform, index) => (
               <tr key={platform.name}>
-                <td>{index + 1}</td>
-                <td>{platform.name}</td>
-                <td>
+                <td data-label="#">{index + 1}</td>
+                <td data-label="Platform (sub-platforms)">{platform.name}</td>
+                <td data-label="Website">
                   <SiteLinks sites={platform.sites} />
                 </td>
-                <td>
+                <td data-label="HQ city & state">
                   {platform.city}, {platform.state}
                   {platform.state === "CA" ? " (California)" : ""}
                 </td>
-                <td>{platform.founded}</td>
-                <td>{platform.focus}</td>
+                <td data-label="Founded">{platform.founded}</td>
+                <td data-label="Core focus / model">{platform.focus}</td>
               </tr>
             ))}
           </tbody>

@@ -106,7 +106,7 @@ export default function Page() {
               content: (
                 <Section headingId="refs" title="References">
                   <DataTable
-                    className="refs refs-table"
+                    className="refs-table"
                     headers={["#", "Title", "Source", "Date", "Link"]}
                     cellClassNames={["num", undefined, undefined, undefined, "url"]}
                     rows={comparisonContent.references.map((row) => [

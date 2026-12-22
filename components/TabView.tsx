@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { scrollActivePanel, scrollToCurrentHash } from "@/lib/scrollToHash";
 
 export type TabItem = {
   id: string;
@@ -13,6 +14,7 @@ const HASH_ALIASES: Record<string, string> = {
   noncal: "other-us",
   inactive: "notes",
   nonus: "notes",
+  notes: "notes",
   "notes-list": "notes",
   handshake: "companies",
   mercor: "companies",
@@ -24,24 +26,48 @@ const HASH_ALIASES: Record<string, string> = {
   caveats: "strategy",
 };
 
+function tabForHash(hash: string, ids: string[]) {
+  const mapped = hash === "refs" ? (ids.includes("references") ? "references" : "notes") : (HASH_ALIASES[hash] ?? hash);
+  return mapped && ids.includes(mapped) ? mapped : null;
+}
+
 export function TabView({ tabs, label }: { tabs: TabItem[]; label: string }) {
   const ids = useMemo(() => tabs.map((tab) => tab.id), [tabs]);
   const [active, setActive] = useState(ids[0]);
+  const scrollMode = useRef<"hash" | "panel" | null>(null);
 
   useEffect(() => {
     const applyHash = () => {
       const hash = window.location.hash.replace("#", "");
-      const mapped = hash === "refs" ? (ids.includes("references") ? "references" : "notes") : (HASH_ALIASES[hash] ?? hash);
-      if (mapped && ids.includes(mapped)) setActive(mapped);
+      const mapped = tabForHash(hash, ids);
+      if (!mapped) return;
+      scrollMode.current = "hash";
+      setActive(mapped);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => scrollToCurrentHash());
+      });
+      window.setTimeout(() => scrollToCurrentHash(), 80);
+      window.setTimeout(() => scrollToCurrentHash(), 200);
     };
     applyHash();
     window.addEventListener("hashchange", applyHash);
     return () => window.removeEventListener("hashchange", applyHash);
   }, [ids]);
 
+  useEffect(() => {
+    if (scrollMode.current !== "panel") return;
+    scrollMode.current = null;
+    requestAnimationFrame(() => scrollActivePanel());
+  }, [active]);
+
   function select(id: string) {
-    setActive(id);
     window.history.replaceState(null, "", `#${id}`);
+    if (id === active) {
+      scrollActivePanel();
+      return;
+    }
+    scrollMode.current = "panel";
+    setActive(id);
   }
 
   return (

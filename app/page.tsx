@@ -123,7 +123,7 @@ export default function Page() {
                       ])}
                     />
                   </Section>
-                  <Section id="notes-list" title="Notes on headquarters">
+                  <Section id="notes" title="Notes on headquarters">
                     <BulletList items={directoryContent.notes} />
                   </Section>
                   <Section id="refs" title="Verified reference links">

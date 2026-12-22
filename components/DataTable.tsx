@@ -28,7 +28,7 @@ export function DataTable({ headers, rows, className, rowHeader = false, cellCla
                 rowHeader && cellIndex === 0 ? (
                   <th key={cellIndex}>{cell}</th>
                 ) : (
-                  <td key={cellIndex} className={cellClassNames?.[cellIndex]}>
+                  <td key={cellIndex} className={cellClassNames?.[cellIndex]} data-label={headers?.[cellIndex]}>
                     {cell}
                   </td>
                 ),
