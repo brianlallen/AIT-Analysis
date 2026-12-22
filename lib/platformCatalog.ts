@@ -5,6 +5,8 @@ export const PLATFORM_ORDER = [
   { id: "surge", label: "Surge AI", names: ["Surge AI (DataAnnotation.tech)", "Surge AI (DataAnnotation)", "Surge AI"] },
   { id: "scale", label: "Scale AI", names: ["Scale AI (Outlier, Remotasks)", "Scale AI"] },
   { id: "snorkel", label: "Snorkel AI", names: ["Snorkel AI"] },
+  { id: "micro1", label: "micro1", names: ["micro1"] },
+  { id: "opentrain", label: "OpenTrain AI", names: ["OpenTrain AI"] },
   { id: "bespoke-labs", label: "Bespoke Labs", names: ["Bespoke Labs"] },
   { id: "deccan-ai", label: "Deccan AI", names: ["Deccan AI (Deccan AI Experts, formerly Soul AI)", "Deccan AI"] },
   { id: "arcfront", label: "Arcfront", names: ["Arcfront (Pareto AI team joined Dec 2026)", "Arcfront"] },
@@ -13,7 +15,6 @@ export const PLATFORM_ORDER = [
   { id: "humansignal", label: "HumanSignal", names: ["HumanSignal (Label Studio)", "HumanSignal"] },
   { id: "labelbox", label: "Labelbox", names: ["Labelbox (Alignerr)", "Labelbox"] },
   { id: "mechanize", label: "Mechanize", names: ["Mechanize"] },
-  { id: "micro1", label: "micro1", names: ["micro1"] },
   { id: "patronus", label: "Patronus AI", names: ["Patronus AI"] },
   { id: "proximal", label: "Proximal", names: ["Proximal"] },
   { id: "sama", label: "Sama", names: ["Sama (formerly Samasource)", "Sama"] },
@@ -34,7 +35,6 @@ export const PLATFORM_ORDER = [
   { id: "alegion", label: "Alegion", names: ["Alegion"] },
   { id: "taskus", label: "TaskUs", names: ["TaskUs"] },
   { id: "defined-ai", label: "Defined.ai", names: ["Defined.ai"] },
-  { id: "opentrain", label: "OpenTrain AI", names: ["OpenTrain AI"] },
 ] as const;
 
 export type PlatformId = (typeof PLATFORM_ORDER)[number]["id"];
