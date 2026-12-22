@@ -1,8 +1,10 @@
 export function stickyTabOffset() {
   const tabBar = document.querySelector<HTMLElement>(".tab-bar");
   if (!tabBar) return 16;
-  const stickyTop = Number.parseFloat(getComputedStyle(tabBar).top) || 0;
-  return stickyTop + tabBar.getBoundingClientRect().height + 16;
+  const wrap = tabBar.closest<HTMLElement>(".tab-bar-wrap") ?? tabBar;
+  const stickyTop = Number.parseFloat(getComputedStyle(wrap).top) || 0;
+  const padTop = wrap === tabBar ? 0 : Number.parseFloat(getComputedStyle(wrap).paddingTop) || 0;
+  return stickyTop + padTop + tabBar.getBoundingClientRect().height + 16;
 }
 
 export function scrollElementBelowTabs(element: HTMLElement | null) {

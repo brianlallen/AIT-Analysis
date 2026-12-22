@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { SiteNav } from "@/components/SiteNav";
 import { scrollActivePanel, scrollToCurrentHash } from "@/lib/scrollToHash";
 
 export type TabItem = {
@@ -31,7 +32,15 @@ function tabForHash(hash: string, ids: string[]) {
   return mapped && ids.includes(mapped) ? mapped : null;
 }
 
-export function TabView({ tabs, label }: { tabs: TabItem[]; label: string }) {
+type TabViewProps = {
+  current: "directory" | "comparison";
+  header: ReactNode;
+  tabs: TabItem[];
+  label: string;
+  mainClassName?: string;
+};
+
+export function TabView({ current, header, tabs, label, mainClassName }: TabViewProps) {
   const ids = useMemo(() => tabs.map((tab) => tab.id), [tabs]);
   const [active, setActive] = useState(ids[0]);
   const scrollMode = useRef<"hash" | "panel" | null>(null);
@@ -71,35 +80,45 @@ export function TabView({ tabs, label }: { tabs: TabItem[]; label: string }) {
   }
 
   return (
-    <div className="tab-shell">
-      <div className="tab-bar" role="tablist" aria-label={label}>
-        {tabs.map((tab) => (
-          <button
-            key={tab.id}
-            type="button"
-            role="tab"
-            id={`tab-${tab.id}`}
-            aria-selected={active === tab.id}
-            aria-controls={`panel-${tab.id}`}
-            className={active === tab.id ? "tab active" : "tab"}
-            onClick={() => select(tab.id)}
-          >
-            {tab.label}
-          </button>
-        ))}
-      </div>
-      {tabs.map((tab) => (
-        <div
-          key={tab.id}
-          role="tabpanel"
-          id={`panel-${tab.id}`}
-          aria-labelledby={`tab-${tab.id}`}
-          hidden={active !== tab.id}
-          className="tab-panel"
-        >
-          {tab.content}
+    <div className="site-shell">
+      <div className="tab-bar-wrap">
+        <div className="tab-bar" role="tablist" aria-label={label}>
+          {tabs.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              id={`tab-${tab.id}`}
+              aria-selected={active === tab.id}
+              aria-controls={`panel-${tab.id}`}
+              className={active === tab.id ? "tab active" : "tab"}
+              onClick={() => select(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
         </div>
-      ))}
+      </div>
+      <aside className="site-sidebar">
+        <SiteNav current={current} />
+      </aside>
+      <div className="site-main">
+        {header}
+        <main className={mainClassName}>
+          {tabs.map((tab) => (
+            <div
+              key={tab.id}
+              role="tabpanel"
+              id={`panel-${tab.id}`}
+              aria-labelledby={`tab-${tab.id}`}
+              hidden={active !== tab.id}
+              className="tab-panel"
+            >
+              {tab.content}
+            </div>
+          ))}
+        </main>
+      </div>
     </div>
   );
 }

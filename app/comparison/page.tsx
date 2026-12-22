@@ -4,7 +4,6 @@ import { CompanySwitcher } from "@/components/CompanySwitcher";
 import { DataTable } from "@/components/DataTable";
 import { Section } from "@/components/Section";
 import { SiteHeader } from "@/components/SiteHeader";
-import { SiteShell } from "@/components/SiteShell";
 import { SiteLinks } from "@/components/SiteLinks";
 import { TabView } from "@/components/TabView";
 import { Toc } from "@/components/Toc";
@@ -16,17 +15,19 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <SiteShell current="comparison">
-      <SiteHeader
-        eyebrow="Five-platform comparison"
-        title={comparisonContent.heading}
-        subtitle={comparisonContent.subtitle}
-        meta={`${comparisonContent.names} · ${comparisonContent.meta}`}
-      />
-      <main className="cmp">
-        <TabView
-          label="Comparison sections"
-          tabs={[
+    <TabView
+      current="comparison"
+      mainClassName="cmp"
+      header={
+        <SiteHeader
+          eyebrow="Five-platform comparison"
+          title={comparisonContent.heading}
+          subtitle={comparisonContent.subtitle}
+          meta={`${comparisonContent.names} · ${comparisonContent.meta}`}
+        />
+      }
+      label="Comparison sections"
+      tabs={[
             {
               id: "overview",
               label: "Overview",
@@ -126,9 +127,7 @@ export default function Page() {
                 </Section>
               ),
             },
-          ]}
-        />
-      </main>
-    </SiteShell>
+      ]}
+    />
   );
 }

@@ -44,9 +44,12 @@ body {
 .site-shell {
   display: grid;
   grid-template-columns: 248px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
   min-height: 100vh;
 }
 .site-sidebar {
+  grid-column: 1;
+  grid-row: 1 / span 2;
   position: sticky;
   top: 0;
   align-self: start;
@@ -57,6 +60,8 @@ body {
   border-right: 1px solid var(--border);
 }
 .site-main {
+  grid-column: 2;
+  grid-row: 2;
   min-width: 0;
   container-type: inline-size;
   container-name: site-main;
@@ -139,19 +144,26 @@ a:hover { text-decoration: underline; }
   color: var(--accent);
 }
 
-.tab-shell { margin-top: -18px; }
+.tab-bar-wrap {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 12px 28px 12px;
+  background: var(--bg);
+}
 .tab-bar {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+  max-width: 1180px;
+  margin: 0 auto;
   padding: 10px;
   background: var(--paper);
   border: 1px solid var(--border);
   border-radius: 18px;
   box-shadow: var(--shadow);
-  position: sticky;
-  top: 12px;
-  z-index: 5;
 }
 .tab {
   border: 0;
@@ -357,8 +369,12 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
 
 @media (max-width: 900px) {
   .site-shell {
-    display: block;
+    display: flex;
+    flex-direction: column;
   }
+  .tab-bar-wrap { order: 1; }
+  .site-sidebar { order: 2; }
+  .site-main { order: 3; }
   .site-sidebar {
     position: static;
     height: auto;
@@ -376,11 +392,10 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
   }
 }
 @media (max-width: 760px) {
-  .site-header, main { padding-left: 14px; padding-right: 14px; }
+  .site-header, main, .tab-bar-wrap { padding-left: 14px; padding-right: 14px; }
   .site-header h1 { font-size: 28px; }
   .metrics, .refs, nav.toc ol { grid-template-columns: 1fr; columns: 1; }
   .bar-row { grid-template-columns: 100px 1fr 90px; }
-  .tab-bar { top: 8px; }
 }
 @media (max-width: 1023px) {
   .controls .field, .controls select, .controls input[type=search] { min-width: 0; width: 100%; }
@@ -456,7 +471,7 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
   .cmp .props tr { grid-template-columns: 1fr; gap: 4px; }
 }
 @media print {
-  .controls, .site-sidebar, .tab-bar, .company-pills, .backlink { display: none; }
+  .controls, .site-sidebar, .tab-bar-wrap, .company-pills, .backlink { display: none; }
   .site-shell { display: block; }
   .tablewrap { overflow: visible; }
   .tablewrap table { display: table; }
