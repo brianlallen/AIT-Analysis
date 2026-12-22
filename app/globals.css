@@ -122,6 +122,23 @@ a:hover { text-decoration: underline; }
   flex-direction: column;
   gap: 6px;
 }
+.site-nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.site-nav-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 0 2px 12px;
+  padding-left: 8px;
+  border-left: 1px solid var(--border);
+}
+.site-nav-sub a {
+  font-size: 13px;
+  padding: 8px 12px;
+}
 .site-nav a {
   color: var(--muted);
   font-size: 14px;
@@ -455,6 +472,15 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     background: var(--accent-soft);
     color: var(--accent);
     font-weight: 650;
+  }
+  .mobile-page-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .mobile-page-list a.mobile-page-sub {
+    padding-left: 22px;
+    font-size: 13px;
   }
 }
 @media (max-width: 760px) {

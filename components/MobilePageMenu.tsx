@@ -1,22 +1,18 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { SITE_NAV, siteNavLabel, type SiteNavId } from "@/lib/siteNav";
 
 type MobilePageMenuProps = {
-  current: "directory" | "comparison";
+  current: SiteNavId;
 };
-
-const PAGES = [
-  { id: "directory", href: "/", label: "US platforms directory" },
-  { id: "comparison", href: "/comparison", label: "Five-platform comparison" },
-] as const;
 
 export function MobilePageMenu({ current }: MobilePageMenuProps) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuId = useId();
-  const currentLabel = PAGES.find((page) => page.id === current)?.label ?? "Pages";
+  const currentLabel = siteNavLabel(current);
 
   useEffect(() => {
     if (!open) return;
@@ -56,16 +52,28 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
       </button>
       {open ? (
         <div className="mobile-page-list" id={menuId} role="menu">
-          {PAGES.map((page) => (
-            <a
-              key={page.id}
-              href={page.href}
-              role="menuitem"
-              aria-current={page.id === current ? "page" : undefined}
-              onClick={() => setOpen(false)}
-            >
-              {page.label}
-            </a>
+          {SITE_NAV.map((item) => (
+            <div className="mobile-page-group" key={item.id}>
+              <a
+                href={item.href}
+                role="menuitem"
+                aria-current={item.id === current ? "page" : undefined}
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </a>
+              {(item.children ?? []).map((child) => (
+                <a
+                  key={child.href}
+                  href={child.href}
+                  role="menuitem"
+                  className="mobile-page-sub"
+                  onClick={() => setOpen(false)}
+                >
+                  {child.label}
+                </a>
+              ))}
+            </div>
           ))}
         </div>
       ) : null}
