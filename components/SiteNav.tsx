@@ -31,8 +31,11 @@ export function SiteNav({ current }: SiteNavProps) {
                 href={item.href}
                 aria-current={parentCurrent ? "page" : undefined}
                 className={!parentCurrent && groupActive ? "is-parent" : undefined}
-                onClick={() => {
-                  if (children.length > 0 && !expanded) expand();
+                onClick={(e) => {
+                  if (children.length > 0) {
+                    e.preventDefault();
+                    toggle();
+                  }
                 }}
               >
                 {item.label}
