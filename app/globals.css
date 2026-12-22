@@ -298,6 +298,20 @@ a:hover { text-decoration: underline; }
   color: var(--accent);
   font-weight: 650;
 }
+.site-nav-sub a.focus-platform {
+  color: #e2e8f0;
+  font-weight: 600;
+  font-size: 13.5px;
+}
+.site-nav-sub a.focus-platform:hover {
+  color: #fff;
+}
+.site-nav-divider {
+  height: 1px;
+  margin: 6px 12px;
+  background: var(--border);
+  opacity: 0.5;
+}
 
 .tab-bar-wrap {
   grid-column: 2;

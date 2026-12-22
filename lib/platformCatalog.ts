@@ -37,6 +37,10 @@ export const PLATFORM_ORDER = [
   { id: "defined-ai", label: "Defined.ai", names: ["Defined.ai"] },
 ] as const;
 
+export const FOCUS_PLATFORMS: Set<string> = new Set([
+  "handshake", "afterquery", "mercor", "surge", "scale", "snorkel",
+]);
+
 export type PlatformId = (typeof PLATFORM_ORDER)[number]["id"];
 
 export function platformHref(id: PlatformId) {

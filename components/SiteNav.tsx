@@ -2,6 +2,7 @@
 
 import { isDirectorySection, SITE_NAV, type SiteNavId } from "@/lib/siteNav";
 import { usePlatformNavExpanded } from "@/lib/platformNavCollapse";
+import { FOCUS_PLATFORMS } from "@/lib/platformCatalog";
 
 type SiteNavProps = {
   current: SiteNavId;
@@ -51,7 +52,18 @@ export function SiteNav({ current }: SiteNavProps) {
             </div>
             {children.length > 0 && expanded ? (
               <div className="site-nav-sub" id="site-nav-platforms">
-                {children.map((child) => (
+                {children.filter((c) => FOCUS_PLATFORMS.has(c.id)).map((child) => (
+                  <a
+                    key={child.href}
+                    href={child.href}
+                    className="focus-platform"
+                    aria-current={child.id === current ? "page" : undefined}
+                  >
+                    {child.label}
+                  </a>
+                ))}
+                <div className="site-nav-divider" />
+                {children.filter((c) => !FOCUS_PLATFORMS.has(c.id)).map((child) => (
                   <a
                     key={child.href}
                     href={child.href}
