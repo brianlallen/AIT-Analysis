@@ -51,7 +51,8 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
         aria-haspopup="menu"
         onClick={() => setOpen((value) => !value)}
       >
-        {currentLabel}
+        <span className="mobile-page-label">{currentLabel}</span>
+        <span className="mobile-page-caret" aria-hidden="true" />
       </button>
       {open ? (
         <div className="mobile-page-list" id={menuId} role="menu">

@@ -396,6 +396,10 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     position: relative;
   }
   .mobile-page-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 100%;
     border: 0;
     background: var(--accent-soft);
     color: var(--accent);
@@ -405,6 +409,21 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     padding: 8px 12px;
     border-radius: 10px;
     cursor: pointer;
+  }
+  .mobile-page-label {
+    min-width: 0;
+  }
+  .mobile-page-caret {
+    flex: 0 0 auto;
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid currentColor;
+    transition: transform 0.15s ease;
+  }
+  .mobile-page-trigger[aria-expanded="true"] .mobile-page-caret {
+    transform: rotate(180deg);
   }
   .mobile-page-list {
     position: absolute;
