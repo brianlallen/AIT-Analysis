@@ -138,12 +138,47 @@ a:hover { text-decoration: underline; }
 .mobile-page-parent {
   display: flex;
   align-items: center;
-  gap: 4px;
+  width: 100%;
+  border-radius: 10px;
 }
 .site-nav-parent a,
 .mobile-page-parent a {
   flex: 1 1 auto;
   min-width: 0;
+}
+.site-nav-parent.has-toggle a,
+.mobile-page-parent.has-toggle a {
+  background: transparent;
+  padding-right: 4px;
+}
+.site-nav-parent.has-toggle a:hover,
+.mobile-page-parent.has-toggle a:hover {
+  background: transparent;
+}
+.site-nav-parent.is-current,
+.mobile-page-parent.is-current {
+  background: var(--accent-soft);
+}
+.site-nav-parent.is-current a,
+.mobile-page-parent.is-current a,
+.site-nav-parent.is-parent a,
+.mobile-page-parent.is-parent a {
+  color: var(--accent);
+  font-weight: 650;
+}
+.site-nav-parent.is-current .site-nav-toggle,
+.mobile-page-parent.is-current .site-nav-toggle,
+.site-nav-parent.is-parent .site-nav-toggle,
+.mobile-page-parent.is-parent .site-nav-toggle {
+  color: var(--accent);
+}
+.site-nav-parent.has-toggle:hover,
+.mobile-page-parent.has-toggle:hover {
+  background: var(--hover);
+}
+.site-nav-parent.is-current:hover,
+.mobile-page-parent.is-current:hover {
+  background: var(--accent-soft);
 }
 .site-nav-toggle {
   flex: 0 0 auto;
@@ -152,6 +187,7 @@ a:hover { text-decoration: underline; }
   justify-content: center;
   width: 28px;
   height: 28px;
+  margin-right: 6px;
   border: 0;
   border-radius: 8px;
   background: transparent;
@@ -159,7 +195,7 @@ a:hover { text-decoration: underline; }
   cursor: pointer;
 }
 .site-nav-toggle:hover {
-  background: var(--hover);
+  background: transparent;
   color: var(--text);
 }
 .site-nav-chevron {
@@ -525,6 +561,11 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
   .mobile-page-list a.is-parent {
     color: var(--accent);
     font-weight: 650;
+  }
+  .mobile-page-list .mobile-page-parent.has-toggle a,
+  .mobile-page-list .mobile-page-parent.has-toggle a:hover,
+  .mobile-page-list .mobile-page-parent.has-toggle a[aria-current="page"] {
+    background: transparent;
   }
   .mobile-page-group,
   #mobile-nav-platforms {

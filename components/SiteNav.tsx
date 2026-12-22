@@ -18,7 +18,14 @@ export function SiteNav({ current }: SiteNavProps) {
         const groupActive = item.id === "directory" && isDirectorySection(current);
         return (
           <div className="site-nav-group" key={item.id}>
-            <div className="site-nav-parent">
+            <div
+              className={[
+                "site-nav-parent",
+                children.length > 0 ? "has-toggle" : "",
+                parentCurrent ? "is-current" : "",
+                !parentCurrent && groupActive ? "is-parent" : "",
+              ].filter(Boolean).join(" ")}
+            >
               <a
                 href={item.href}
                 aria-current={parentCurrent ? "page" : undefined}

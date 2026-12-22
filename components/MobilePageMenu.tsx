@@ -61,7 +61,14 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
         <div className="mobile-page-list" id={menuId} role="menu">
           {SITE_NAV.map((item) => (
             <div className="mobile-page-group" key={item.id}>
-              <div className="mobile-page-parent">
+              <div
+                className={[
+                  "mobile-page-parent",
+                  (item.children ?? []).length > 0 ? "has-toggle" : "",
+                  item.id === current ? "is-current" : "",
+                  item.id !== current && item.id === "directory" && isDirectorySection(current) ? "is-parent" : "",
+                ].filter(Boolean).join(" ")}
+              >
                 <a
                   href={item.href}
                   role="menuitem"
