@@ -62,10 +62,16 @@ li{margin:4px 0}
 footer{border-top:1px solid var(--border);padding-top:16px;color:var(--muted);font-size:13.5px}
 @media (max-width:760px){main{padding:24px 14px 48px}.metrics{grid-template-columns:1fr}nav.toc ol{columns:1}.refs{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr 90px}h1{font-size:25px}}
 @media print{.controls{display:none}.tablewrap{overflow:visible}a{color:inherit}}
+.site-nav{display:inline-flex;gap:4px;flex-wrap:wrap;border:1px solid var(--border);border-radius:12px;padding:4px;background:var(--paper);margin:0 0 22px}
+.site-nav a{color:var(--text);font-size:14px;padding:6px 14px;border-radius:9px}
+.site-nav a:hover{text-decoration:none;background:var(--hover)}
+.site-nav a[aria-current="page"]{background:var(--accent-soft);font-weight:600}
+.cmp-link{margin:14px 0 0;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:12px;background:var(--paper)}
 </style>
 </head>
 <body>
 <main>
+<nav class="site-nav" aria-label="Site pages"><a href="index.html" aria-current="page">US platforms directory</a><a href="comparison.html">Five-platform comparison</a></nav>
 <h1>US-headquartered AI training platforms, with California extracted</h1>
 <p class="summary">A verified directory of 36 active AI training, RLHF, expert-data, annotation and evaluation platforms headquartered in the United States, with the 26 California-headquartered platforms listed separately. Researched December 21, 2026.</p>
 
@@ -80,6 +86,7 @@ footer{border-top:1px solid var(--border);padding-top:16px;color:var(--muted);fo
 <div class="chart" role="img" aria-label="Platforms by headquarters state"><div class="bar-row"><div class="bar-label">California</div><div class="bar-track"><div class="bar primary" style="width:100.0%"></div></div><div class="bar-val">26 platforms</div></div><div class="bar-row"><div class="bar-label">New York</div><div class="bar-track"><div class="bar" style="width:15.4%"></div></div><div class="bar-val">4 platforms</div></div><div class="bar-row"><div class="bar-label">New Jersey</div><div class="bar-track"><div class="bar" style="width:3.8%"></div></div><div class="bar-val">1 platform</div></div><div class="bar-row"><div class="bar-label">Massachusetts</div><div class="bar-track"><div class="bar" style="width:3.8%"></div></div><div class="bar-val">1 platform</div></div><div class="bar-row"><div class="bar-label">Texas</div><div class="bar-track"><div class="bar" style="width:7.7%"></div></div><div class="bar-val">2 platforms</div></div><div class="bar-row"><div class="bar-label">Washington</div><div class="bar-track"><div class="bar" style="width:7.7%"></div></div><div class="bar-val">2 platforms</div></div></div>
 <p>Scope: only platforms that are active as of December 21, 2026 and whose US headquarters could be verified are counted. Closed, acquired or absorbed platforms and platforms headquartered outside the US are listed further down, with the reason.</p>
 <nav class="toc" aria-label="Contents"><ol><li><a href="#overview">Overview and summary counts</a></li><li><a href="#california">California-headquartered platforms</a></li><li><a href="#master">Full US-headquartered list</a></li><li><a href="#noncal">Non-California US platforms</a></li><li><a href="#inactive">Not listed: closed, acquired or absorbed</a></li><li><a href="#nonus">Excluded: headquarters outside the US</a></li><li><a href="#notes">Notes on headquarters</a></li><li><a href="#refs">Verified reference links</a></li></ol></nav>
+<p class="cmp-link">Also available: the <a href="comparison.html">AI training data platforms comparison</a> covering Handshake, Mercor, AfterQuery, Scale AI (Outlier, Remotasks) and Surge AI (DataAnnotation): websites, headquarters, CEO, founding year, employees, strategy and references.</p>
 </section>
 
 <section id="california">
