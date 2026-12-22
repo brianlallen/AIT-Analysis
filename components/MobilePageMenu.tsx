@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { isDirectorySection, SITE_NAV, siteNavLabel, type SiteNavId } from "@/lib/siteNav";
 import { usePlatformNavExpanded } from "@/lib/platformNavCollapse";
+import { revealScrollbar } from "@/lib/scrollReveal";
 
 type MobilePageMenuProps = {
   current: SiteNavId;
@@ -58,7 +59,12 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
         <span className="mobile-page-caret" aria-hidden="true" />
       </button>
       {open ? (
-        <div className="mobile-page-list" id={menuId} role="menu">
+        <div
+          className="mobile-page-list"
+          id={menuId}
+          role="menu"
+          onScroll={(event) => revealScrollbar(event.currentTarget)}
+        >
           {SITE_NAV.map((item) => (
             <div className="mobile-page-group" key={item.id}>
               <div

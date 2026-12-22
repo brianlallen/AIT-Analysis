@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { MobilePageMenu } from "@/components/MobilePageMenu";
 import { SiteNav } from "@/components/SiteNav";
+import { revealScrollbar } from "@/lib/scrollReveal";
 import { scrollActivePanel, scrollToCurrentHash } from "@/lib/scrollToHash";
 import type { SiteNavId } from "@/lib/siteNav";
 
@@ -108,7 +109,12 @@ export function TabView({ current, header, tabs, label, mainClassName }: TabView
         ) : null}
         <MobilePageMenu current={current} />
       </div>
-      <aside className="site-sidebar">
+      <aside
+        className="site-sidebar"
+        tabIndex={0}
+        aria-label="Sidebar"
+        onScroll={(event) => revealScrollbar(event.currentTarget)}
+      >
         <SiteNav current={current} />
       </aside>
       <div className="site-main">

@@ -54,12 +54,53 @@ body {
   top: 0;
   align-self: start;
   height: 100vh;
-  overflow-y: scroll;
+  overflow-y: auto;
   scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--muted) 28%, transparent) transparent;
   padding: 28px 16px;
   background: var(--bg);
   color: var(--text);
   border-right: 1px solid var(--border);
+}
+.site-sidebar:hover,
+.site-sidebar:focus-within,
+.site-sidebar.is-scrolling {
+  scrollbar-color: color-mix(in srgb, var(--muted) 78%, transparent) transparent;
+}
+.site-sidebar:focus {
+  outline: none;
+}
+.site-sidebar:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.site-sidebar::-webkit-scrollbar,
+.mobile-page-list::-webkit-scrollbar {
+  width: 8px;
+}
+.site-sidebar::-webkit-scrollbar-button,
+.mobile-page-list::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.site-sidebar::-webkit-scrollbar-track,
+.mobile-page-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.site-sidebar::-webkit-scrollbar-thumb,
+.mobile-page-list::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 28%, transparent);
+  border-radius: 999px;
+}
+.site-sidebar:hover::-webkit-scrollbar-thumb,
+.site-sidebar:focus-within::-webkit-scrollbar-thumb,
+.site-sidebar.is-scrolling::-webkit-scrollbar-thumb,
+.mobile-page-list:hover::-webkit-scrollbar-thumb,
+.mobile-page-list:focus-within::-webkit-scrollbar-thumb,
+.mobile-page-list.is-scrolling::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 78%, transparent);
 }
 .site-main {
   grid-column: 2;
@@ -537,11 +578,18 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     min-width: min(240px, calc(100vw - 28px));
     max-height: min(70vh, 520px);
     overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--muted) 28%, transparent) transparent;
     padding: 6px;
     background: var(--paper);
     border: 1px solid var(--border);
     border-radius: 12px;
     box-shadow: var(--shadow);
+  }
+  .mobile-page-list:hover,
+  .mobile-page-list:focus-within,
+  .mobile-page-list.is-scrolling {
+    scrollbar-color: color-mix(in srgb, var(--muted) 78%, transparent) transparent;
   }
   .mobile-page-list a {
     color: var(--muted);
