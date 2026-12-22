@@ -111,7 +111,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               />
               <p className="footer-note">{comparisonContent.footer}</p>
               <p className="backlink">
-                <a href="/comparison">← Back to the five-platform comparison</a>
+                <a href="/comparison">← Back to the Strategic comparison</a>
               </p>
             </Section>
           ),

@@ -356,27 +356,6 @@ footer, .footer-note {
 }
 .backlink { margin: 8px 0 0; }
 
-.company-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 16px;
-}
-.company-pill {
-  border: 1px solid var(--border);
-  background: var(--paper);
-  color: var(--text);
-  font: inherit;
-  padding: 8px 14px;
-  border-radius: 999px;
-  cursor: pointer;
-}
-.company-pill.active {
-  background: var(--accent-soft);
-  border-color: var(--accent);
-  font-weight: 650;
-}
-
 .cmp .props th {
   width: 18%;
   background: var(--hover);
@@ -572,7 +551,7 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
   .cmp .props tr { grid-template-columns: 1fr; gap: 4px; }
 }
 @media print {
-  .controls, .site-sidebar, .tab-bar-wrap, .company-pills, .backlink { display: none; }
+  .controls, .site-sidebar, .tab-bar-wrap, .backlink { display: none; }
   .site-shell { display: block; }
   .tablewrap { overflow: visible; }
   .tablewrap table { display: table; }

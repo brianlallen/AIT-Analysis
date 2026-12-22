@@ -28,7 +28,7 @@ export const SITE_NAV: SiteNavItem[] = [
   },
   {
     id: "comparison",
-    label: "Five-platform comparison",
+    label: "Strategic comparison",
     href: "/comparison",
   },
 ];

@@ -84,22 +84,24 @@ export function TabView({ current, header, tabs, label, mainClassName }: TabView
   return (
     <div className="site-shell">
       <div className="tab-bar-wrap">
-        <div className="tab-bar" role="tablist" aria-label={label}>
-          {tabs.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              role="tab"
-              id={`tab-${tab.id}`}
-              aria-selected={active === tab.id}
-              aria-controls={`panel-${tab.id}`}
-              className={active === tab.id ? "tab active" : "tab"}
-              onClick={() => select(tab.id)}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
+        {tabs.length > 1 ? (
+          <div className="tab-bar" role="tablist" aria-label={label}>
+            {tabs.map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                id={`tab-${tab.id}`}
+                aria-selected={active === tab.id}
+                aria-controls={`panel-${tab.id}`}
+                className={active === tab.id ? "tab active" : "tab"}
+                onClick={() => select(tab.id)}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+        ) : null}
         <MobilePageMenu current={current} />
       </div>
       <aside className="site-sidebar">
