@@ -8,7 +8,7 @@ type SiteNavProps = {
 };
 
 export function SiteNav({ current }: SiteNavProps) {
-  const { expanded, toggle } = usePlatformNavExpanded();
+  const { expanded, toggle, expand } = usePlatformNavExpanded();
 
   return (
     <nav className="site-nav" aria-label="Site pages">
@@ -30,6 +30,9 @@ export function SiteNav({ current }: SiteNavProps) {
                 href={item.href}
                 aria-current={parentCurrent ? "page" : undefined}
                 className={!parentCurrent && groupActive ? "is-parent" : undefined}
+                onClick={() => {
+                  if (children.length > 0 && !expanded) expand();
+                }}
               >
                 {item.label}
               </a>

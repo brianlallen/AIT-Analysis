@@ -13,6 +13,11 @@ export function usePlatformNavExpanded() {
     if (stored === "1") setExpanded(true);
   }, []);
 
+  function setExpandedState(next: boolean) {
+    sessionStorage.setItem(STORAGE_KEY, next ? "1" : "0");
+    setExpanded(next);
+  }
+
   function toggle() {
     setExpanded((value) => {
       const next = !value;
@@ -21,5 +26,9 @@ export function usePlatformNavExpanded() {
     });
   }
 
-  return { expanded, toggle };
+  function expand() {
+    setExpandedState(true);
+  }
+
+  return { expanded, toggle, expand };
 }

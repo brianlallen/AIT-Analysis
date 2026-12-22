@@ -14,7 +14,7 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuId = useId();
   const currentLabel = siteNavLabel(current);
-  const { expanded, toggle } = usePlatformNavExpanded();
+  const { expanded, toggle, expand } = usePlatformNavExpanded();
 
   useEffect(() => {
     if (!open) return;
@@ -74,7 +74,14 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
                   role="menuitem"
                   aria-current={item.id === current ? "page" : undefined}
                   className={item.id !== current && item.id === "directory" && isDirectorySection(current) ? "is-parent" : undefined}
-                  onClick={() => setOpen(false)}
+                  onClick={(event) => {
+                    if ((item.children ?? []).length > 0 && !expanded) {
+                      event.preventDefault();
+                      expand();
+                      return;
+                    }
+                    setOpen(false);
+                  }}
                 >
                   {item.label}
                 </a>
