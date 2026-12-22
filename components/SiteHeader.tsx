@@ -13,7 +13,7 @@ export function SiteHeader({ current, eyebrow, title, subtitle, meta }: SiteHead
     <header className="site-header">
       <div className="site-header-inner">
         <div className="brand-row">
-          <div>
+          <div className="brand-copy">
             <p className="eyebrow">{eyebrow}</p>
             <h1>{title}</h1>
           </div>
