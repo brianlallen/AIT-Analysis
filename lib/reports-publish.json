@@ -1,0 +1,5357 @@
+{
+ "generated": "December 22, 2026",
+ "reports": [
+  {
+   "directory_number": 1,
+   "slug": "bespoke-labs",
+   "proposed_path": "/platforms/bespoke-labs",
+   "name": "Bespoke Labs",
+   "page_title": "Bespoke Labs",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Bespoke Labs",
+    "subtitle": "Applied research lab building RL environments, and the training and inference infrastructure, for post-training AI agents.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "bespokelabs.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Mountain View, California, US (800 W El Camino Real)",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Mahesh Sathiamoorthy, co-founder (former Google DeepMind research engineer). Co-founder and Chief Science Officer: Alex Dimakis (UC Berkeley professor).",
+     "refs": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2024 (Dealroom, The Next Web). The directory notes the first SEC filing was in June 2024.",
+     "refs": [
+      4,
+      5
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "About 40 people (The Next Web, July 2026).",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$40M across a Series A led by Wing VC and an earlier seed led by 8VC, announced July 6, 2026. Wing says it led a $31.3M Series A. Angels include people working at Anthropic, OpenAI and Meta.",
+     "refs": [
+      4,
+      3,
+      6
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Frontier labs and neo labs; enterprise case studies with Credit Karma and Snowflake.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Announced $40M funding (July 2026); released MAC Bench for multi-agent coordination and AutoResearchExam (2026).",
+     "refs": [
+      4,
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Bespoke Labs",
+    "sites": [
+     {
+      "label": "bespokelabs.ai/",
+      "url": "https://bespokelabs.ai/"
+     }
+    ],
+    "hq": "Mountain View, CA, US",
+    "ceo": "Mahesh Sathiamoorthy (co-founder)",
+    "founded": "2024",
+    "employees": "About 40 (The Next Web, July 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Builds RL environments for labs and enterprises: real codebases, tools and tasks with automated verifiers, offered as custom builds or an off-the-shelf catalog.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Platform: Horizon builds environments and post-trains models with RL, then serves them in production; Argus checks environments for rubric and reward-hacking problems.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Research-led: co-author of Terminal-Bench (ICLR 2026) and creator of OpenThoughts, Bespoke-MiniCheck and the GEPA optimizer.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Enterprise offer: helps enterprise teams turn agent workflows into proprietary, cheaper models, as in the Credit Karma case study.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: treats environment-building as research rather than contractor work (The Next Web).",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: a small team competing with larger, well-funded environment vendors.",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Bespoke Labs: applied research lab for post-training",
+     "source": "Bespoke Labs",
+     "date": "",
+     "url": "https://bespokelabs.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Bespoke Labs contact (Mountain View office)",
+     "source": "Bespoke Labs",
+     "date": "",
+     "url": "https://bespokelabs.ai/contact",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Investing in Bespoke Labs",
+     "source": "Wing VC",
+     "date": "Jul 2026",
+     "url": "https://www.wing.vc/content/investing-in-bespoke-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Bespoke Labs raises $40M to build the training grounds for reliable AI agents",
+     "source": "The Next Web",
+     "date": "Jul 7, 2026",
+     "url": "https://thenextweb.com/news/bespoke-labs-40m-ai-agent-training-environments",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Bespoke Labs company profile (founded 2024)",
+     "source": "Dealroom",
+     "date": "Nov 6, 2026",
+     "url": "https://dealroom.co/companies/bespoke-labs/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Bespoke Labs raises $40M in funding",
+     "source": "FinSMEs",
+     "date": "Jul 6, 2026",
+     "url": "https://www.finsmes.com/2026/07/bespoke-labs-raises-40m-in-funding.html",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 2,
+   "slug": "deccan-ai",
+   "proposed_path": "/platforms/deccan-ai",
+   "name": "Deccan AI (Deccan AI Experts, formerly Soul AI)",
+   "page_title": "Deccan AI (formerly Soul AI)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Deccan AI",
+    "subtitle": "Post-training data, RLHF and evaluation across coding, multimodal and physical AI, plus RL environments (STARK), enterprise evals (Helix) and agents (EnterpriseOS).",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Websites",
+     "value": "deccan.ai/ · contributor platform Deccan AI Experts (formerly Soul AI)",
+     "refs": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Mountain View, California, US (LinkedIn); TechCrunch describes it as headquartered in the San Francisco Bay Area, with operations in Hyderabad.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Rukesh Reddy, founder.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "October 2024 (TechCrunch). Started with data annotation.",
+     "refs": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "About 125 employees (founder to TechCrunch, March 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Contributor network",
+     "value": "More than 1 million contributors, including students, domain experts and PhDs; about 5,000 to 10,000 active in a typical month (founder to TechCrunch, March 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$25M Series A led by A91 Partners, with Susquehanna International Group and Prosus Ventures (announced by the company April 14, 2026; reported March 25, 2026). Valuation not publicly disclosed.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Google DeepMind and Snowflake (company, via TechCrunch); about 10 customers and a couple of dozen active projects (March 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "$25M Series A; expansion into RL environments and enterprise evals and agents.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Deccan AI (formerly Soul AI)",
+    "sites": [
+     {
+      "label": "deccan.ai/",
+      "url": "https://www.deccan.ai/"
+     }
+    ],
+    "hq": "Mountain View, CA, US",
+    "ceo": "Rukesh Reddy (founder)",
+    "founded": "2024",
+    "employees": "About 125 employees (Mar 2026, TechCrunch); 1M+ contributors (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Started with expert-led SFT data and evals, which it calls the foundation for its later work.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Six data domains: coding, physical intelligence, agentic, functional streams, multimodal and model alignment.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Shift to RL: STARK RL environments train models on outcomes inside realistic systems, with trace-level verifiers.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Enterprise expansion: Helix, a hybrid human and AI eval and observability suite, and EnterpriseOS, an agentic platform for back-office work.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: tasks written by domain experts from workflows they run, grounded in real workflows rather than synthetic proxies.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Risk: quality tolerance in post-training is \"close to zero\" and labs often need large volumes within days (founder).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Deccan AI: post-training data across coding, multimodal and physical AI",
+     "source": "Deccan AI",
+     "date": "",
+     "url": "https://www.deccan.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "$25M in Series A: Building Superaccurate AI",
+     "source": "Deccan AI blog",
+     "date": "Apr 14, 2026",
+     "url": "https://www.deccan.ai/blogs/announcing-our-25m-series-a-to-build-superaccurate-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Deccan AI raises $25M (Bay Area HQ, founded Oct 2024)",
+     "source": "TechCrunch",
+     "date": "Mar 25, 2026",
+     "url": "https://techcrunch.com/2026/03/25/deccan-ai-raises-25m-as-ai-training-push-relies-on-india-based-workforce/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Deccan AI Experts (formerly Soul AI) review",
+     "source": "AITrainingJobs",
+     "date": "",
+     "url": "https://www.aitrainingjobs.it/deccan-ai-experts-soul-ai-review-2026-pay-how-it-works/",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 4,
+   "slug": "arcfront",
+   "proposed_path": "/platforms/arcfront",
+   "name": "Arcfront (Pareto AI team joined Dec 2026)",
+   "page_title": "Arcfront",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Arcfront",
+    "subtitle": "Research lab that turns records of real expert work into training data, RL environments and sector evals for frontier models.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "arcfront.ai/ (legal entity Evaratus Inc.)",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Anshuman Singh, co-founder (co-founder of InterviewBit and Scaler). Co-founder: Naman Bhalla.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2026; came out of stealth on November 20, 2026.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "About 100 full-time staff (CEO post on X, November 2026).",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Partners and environments",
+     "value": "400+ exclusive enterprise partners, 50+ petabytes of their data and 5,000+ simulated RL environments (company, December 2026). At launch it cited 300+ enterprise partners and 1,000+ RL environments.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Customers",
+     "value": "Says four of the five frontier AI labs became customers in under a year; the labs are not named.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Launch out of stealth (November 20, 2026); Pareto AI's research, engineering and human data team joined Arcfront, and Pareto founder Phoebe Yao became a strategic advisor (December 3, 2026).",
+     "refs": [
+      2,
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Arcfront",
+    "sites": [
+     {
+      "label": "arcfront.ai/",
+      "url": "https://arcfront.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Anshuman Singh (co-founder)",
+    "founded": "2026",
+    "employees": "About 100 full-time staff (CEO post, Nov 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Builds \"Decision Arc Data\": records of how experts move from a situation to an outcome, turned into verifiable training data and RL environments.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Products: RL environments for software engineering, SRE, cyber and co-work tasks built from real enterprise work, and sector evals for healthcare, life sciences, legal and finance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: partnerships with enterprises that hold records of real work, checked against known outcomes.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Pareto AI team: adds expert-judgment capability, having recruited lawyers, doctors and physicists for frontier-lab data projects.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Revenue: investors and commentators claimed a $1B annualized run rate within a year; this is not confirmed by the company in sources reviewed.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: customer claims are unnamed, and figures for partners and environments changed between November and December 2026.",
+     "refs": [
+      2,
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Arcfront: real-world data for frontier models",
+     "source": "Arcfront",
+     "date": "",
+     "url": "https://arcfront.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "The Pareto team is joining Arcfront (San Francisco)",
+     "source": "Arcfront blog",
+     "date": "Dec 3, 2026",
+     "url": "https://arcfront.ai/blog/pareto-joins-arcfront",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Arcfront says four of five frontier AI labs are its customers",
+     "source": "IncBusiness",
+     "date": "Nov 22, 2026",
+     "url": "https://www.incbusiness.in/news/arcfront-says-four-of-five-frontier-ai-labs-are-its-customers",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Arcfront co-founder post on X (team size)",
+     "source": "Anshuman Singh on X",
+     "date": "Nov 2026",
+     "url": "https://x.com/anshuman_ssh/status/2123871317971853487",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 5,
+   "slug": "datacurve",
+   "proposed_path": "/platforms/datacurve",
+   "name": "Datacurve",
+   "page_title": "Datacurve",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Datacurve",
+    "subtitle": "Coding data from skilled software engineers for training and evaluating LLMs, with agent traces and long-horizon RL infrastructure.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "datacurve.ai/ (San Francisco, CA)",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Serena Ge, founder and CEO. Co-founder: Charley Lee.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2024 (YC Winter 2024).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Contributor network",
+     "value": "Uses a bounty system that pays skilled software engineers to complete hard-to-source datasets; more than $1M in bounties paid as of October 2025.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$15M Series A led by Chemistry (October 9, 2025), after a $2.7M seed. About $18.2M raised in total (CB Insights). Valuation not publicly disclosed.",
+     "refs": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Generative AI dev-tool startups and foundation model labs (YC launch post).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Published work on scaling its RL infrastructure to long-horizon software tasks (2026).",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Datacurve",
+    "sites": [
+     {
+      "label": "datacurve.ai/",
+      "url": "https://datacurve.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Serena Ge (founder)",
+    "founded": "2024 (YC W24)",
+    "employees": "Not publicly disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Produces expert-quality coding data at scale for fine-tuning LLMs, for tasks such as debugging, code completion, refactoring and explanation.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: a gamified annotation platform that attracts strong engineers, including competitive programmers, who enjoy coding challenges.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Treats contributor experience as a consumer product to attract and retain skilled engineers (co-founder to TechCrunch).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Shift: as post-training moved to complex RL environments, Datacurve focused on agent traces and long-horizon RL infrastructure for software tasks.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Possible expansion: the co-founder said the model could extend to finance, marketing or medicine.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Datacurve: the data engine for frontier AI",
+     "source": "Datacurve",
+     "date": "",
+     "url": "https://datacurve.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Datacurve (San Francisco, founded 2024)",
+     "source": "Y Combinator",
+     "date": "",
+     "url": "https://www.ycombinator.com/companies/datacurve",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Datacurve raises $15 million to take on Scale AI",
+     "source": "TechCrunch",
+     "date": "Oct 9, 2025",
+     "url": "https://techcrunch.com/2025/10/09/datacurve-raises-15-million-to-take-on-scaleai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Datacurve funding and financials",
+     "source": "CB Insights",
+     "date": "",
+     "url": "https://www.cbinsights.com/company/datacurve/financials",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Datacurve profile (San Francisco)",
+     "source": "Sacra",
+     "date": "",
+     "url": "https://sacra.com/c/datacurve/",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 7,
+   "slug": "hive",
+   "proposed_path": "/platforms/hive",
+   "name": "Hive (now Deploy)",
+   "page_title": "Hive (now Deploy)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Hive (now Deploy)",
+    "subtitle": "Managed data collection and annotation with a large crowd workforce; the company rebranded as Deploy, an AI inference platform, in October 2026.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Websites",
+     "value": "thehive.ai/ · deploy.com/ (new brand site)",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US; offices in San Francisco, Seattle and New York.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Kevin Guo, CEO of Deploy.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2013 (directory). The company says it started \"nearly a decade ago\" with content moderation models.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "More than 250 employees (company, October 2026).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Contributor network",
+     "value": "More than 5M registered workers on its labeling platform, labeling 10M+ items daily (company data labeling page).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Raised more than $200M from investors including General Catalyst, 8VC and others (company). Valuation not publicly disclosed.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Hive renamed itself Deploy on October 26, 2026, repositioning as an enterprise AI inference platform for open-source and proprietary models. The enterprise data annotation page is still online.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Hive (now Deploy)",
+    "sites": [
+     {
+      "label": "thehive.ai/",
+      "url": "https://thehive.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Kevin Guo",
+    "founded": "2013",
+    "employees": "More than 250 employees (company, Oct 2026); 5M+ registered labeling workers (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Data services: fully managed data collection and annotation for enterprise clients needing large volumes of labeled data, such as OCR documents and autonomous-vehicle images.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Quality approach: each task goes to multiple contributors for independent corroboration, and every project is checked before delivery.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Core business: Hive built proprietary models for content moderation, AI-generated content detection and IP detection, and says hundreds of large organizations send billions of content items through its APIs daily.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "2026 shift: as Deploy, the company focuses on serving open-source frontier LLMs and its proprietary models through an inference platform.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Risk: data annotation is now a small part of the public positioning, so its future as an AI training platform is uncertain.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Hive is now Deploy (October 2026)",
+     "source": "Hive / Deploy blog",
+     "date": "Oct 26, 2026",
+     "url": "https://thehive.ai/blog/hive-is-now-deploy",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Hive enterprise data labeling service",
+     "source": "Hive",
+     "date": "",
+     "url": "https://thehive.ai/data-labeling",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Hive company profile (San Francisco)",
+     "source": "Wikipedia",
+     "date": "",
+     "url": "https://en.wikipedia.org/wiki/Hive_(artificial_intelligence_company)",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 8,
+   "slug": "humansignal",
+   "proposed_path": "/platforms/humansignal",
+   "name": "HumanSignal (Label Studio)",
+   "page_title": "HumanSignal (Label Studio)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "HumanSignal",
+    "subtitle": "Maker of Label Studio, the open-source and enterprise labeling and evaluation platform, plus managed data services with expert annotators.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Websites",
+     "value": "humansignal.com/ · labelstud.io/ (Label Studio)",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (directory; LinkedIn)",
+     "refs": [
+      5,
+      4
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Michael Malyuk, CEO.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2019 (formerly Heartex).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. LinkedIn lists the band 51–200; Revelio Labs estimates about 154 (June 2026). Remote-first team.",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "label": "Community",
+     "value": "Label Studio has 250,000+ users (About page) and a community of more than 1 million AI builders, with 28,000+ GitHub stars (December 2026).",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$30M raised from Redpoint Ventures, Unusual Ventures, Bow Capital and Swift Ventures (company). Valuation not publicly disclosed.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Large enterprises such as Bombora, Geberit, Outreach, Trivago and Zendesk (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Label Studio became the built-in data annotation tool in Amazon SageMaker AI (December 11, 2026); passed 1 billion annotations (December 14, 2026); partnership with Docling for document AI (August 2026).",
+     "refs": [
+      2,
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "HumanSignal (Label Studio)",
+    "sites": [
+     {
+      "label": "humansignal.com/",
+      "url": "https://humansignal.com/"
+     },
+     {
+      "label": "labelstud.io/",
+      "url": "https://labelstud.io/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Michael Malyuk",
+    "founded": "2019",
+    "employees": "Not officially disclosed; LinkedIn band 51–200; about 154 (Revelio Labs estimate, June 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Open-core model: free open-source Label Studio under Apache 2.0, plus Label Studio Enterprise with security, quality controls and compliance.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Shift from labeling to evaluation: more teams use Label Studio to review and evaluate model and agent outputs, not only to label training data.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Services: managed data services where HumanSignal's annotators, data scientists and project managers deliver custom datasets.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Integrations with models from OpenAI, Anthropic, Google and others, and with evaluation tools such as LangSmith and Braintrust.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Distribution: built into Amazon SageMaker AI, which widens its reach among enterprise ML teams.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "HumanSignal: scale human judgment, build better AI",
+     "source": "HumanSignal",
+     "date": "",
+     "url": "https://humansignal.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "About HumanSignal (founded 2019)",
+     "source": "HumanSignal",
+     "date": "",
+     "url": "https://humansignal.com/about/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Label Studio passes 1 billion annotations",
+     "source": "HumanSignal press release",
+     "date": "Dec 14, 2026",
+     "url": "https://humansignal.com/press/one-billion-data-annotations",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "HumanSignal, Inc. California filing (San Francisco)",
+     "source": "BizProfile",
+     "date": "",
+     "url": "https://bizprofile.net/ca/san-francisco/heartex-inc",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "HumanSignal LinkedIn company page",
+     "source": "LinkedIn",
+     "date": "",
+     "url": "https://www.linkedin.com/company/humansignal",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "HumanSignal number of employees",
+     "source": "Revelio Labs",
+     "date": "",
+     "url": "https://www.reveliolabs.com/companies/humansignal/employees",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 9,
+   "slug": "labelbox",
+   "proposed_path": "/platforms/labelbox",
+   "name": "Labelbox (Alignerr)",
+   "page_title": "Labelbox (Alignerr)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Labelbox",
+    "subtitle": "Labeling platform turned data engine for frontier AI: RL environments and evaluations (Horizon), managed enterprise agents (Recursion), and the Alignerr expert network.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Websites",
+     "value": "labelbox.com/ (company) · alignerr.com/ (Alignerr expert network)",
+     "refs": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (Mission District)",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Manu Sharma, co-founder. Co-founders: Brian Rieger and Dan Rasmuson.",
+     "refs": [
+      2,
+      6
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2018, as labeling software for machine learning teams.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. Third-party estimates: about 405 (Revelio Labs, June 2026). LinkedIn lists the band 51–200. One investor profile lists 144.",
+     "refs": [
+      7,
+      6
+     ]
+    },
+    {
+     "label": "Expert network",
+     "value": "Alignerr, Labelbox's expert network. Labelbox said it had more than 1 million domain experts in February 2026 and more than 4 million people in October 2026.",
+     "refs": [
+      4,
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "More than $100M Series E, including equity and a credit facility, at a $1.25B pre-money valuation, led by Infinitum Partners (October 14, 2026). About $289M raised in total (StockAnalysis, CB Insights).",
+     "refs": [
+      1,
+      6,
+      8
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "250+ customers; Labelbox says 90%+ of leading US AI labs work with it, plus hyperscalers, startups and Fortune 500 companies.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Acquired Upcraft, an AI sales-automation startup, to scale expert outreach in Alignerr (February 2026). Launched Recursion Managed Agents for enterprises (October 2026). Series E and a partnership with Wipro across Horizon and Recursion (October–November 2026). Says it reached profitability in 2026 while growing more than 5x year over year.",
+     "refs": [
+      4,
+      1,
+      5
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Labelbox (Alignerr)",
+    "sites": [
+     {
+      "label": "labelbox.com/",
+      "url": "https://labelbox.com/"
+     },
+     {
+      "label": "alignerr.com/",
+      "url": "https://www.alignerr.com/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Manu Sharma (co-founder)",
+    "founded": "2018",
+    "employees": "Not officially disclosed; about 405 (Revelio Labs estimate, June 2026); expert network 4M+ people (company claim, Oct 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Labelbox describes three chapters: labeling software for AI teams, RL environments and evaluations for frontier labs (Horizon), and agents that do enterprise work on their own (Recursion).",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: Labelbox says it builds every layer itself, including its own agent harness, sandbox infrastructure running millions of VMs, RL post-training infrastructure, and one of the largest expert networks.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Expert sourcing: Alignerr is a curated network of subject-matter experts matched to projects from leading AI labs. Alignerr contributors contract with Alignerr LLC.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Customers: 250+ customers, and 90%+ of leading US AI labs and hyperscalers (company claims).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Enterprise push: Recursion Managed Agents, opened to enterprises in October 2026, and a November 2026 partnership with Wipro, whose venture arm invested in the Series E.",
+     "refs": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "Shift: moving from a labeling-platform vendor toward RL environments for labs and agent software for enterprises, which puts it in competition with both data vendors and enterprise agent platforms.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Labelbox raises $100M+ Series E",
+     "source": "Labelbox blog",
+     "date": "Oct 14, 2026",
+     "url": "https://labelbox.com/blog/labelbox-series-e/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "About Labelbox (San Francisco headquarters, founded 2018)",
+     "source": "Labelbox",
+     "date": "",
+     "url": "https://labelbox.com/company/about/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "About Alignerr",
+     "source": "Alignerr",
+     "date": "",
+     "url": "https://www.alignerr.com/about",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Welcoming Upcraft to the Labelbox team",
+     "source": "Labelbox blog",
+     "date": "Feb 10, 2026",
+     "url": "https://labelbox.com/blog/welcoming-upcraft-to-the-labelbox-team",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Labelbox and Wipro partner across Horizon and Recursion",
+     "source": "Labelbox blog",
+     "date": "Nov 11, 2026",
+     "url": "https://labelbox.com/blog/labelbox-wipro-partnership/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Labelbox company profile",
+     "source": "Silicon Valley Invest Club",
+     "date": "",
+     "url": "https://siliconvalleyinvestclub.com/companies/labelbox/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 7,
+     "title": "Labelbox number of employees",
+     "source": "Revelio Labs",
+     "date": "",
+     "url": "https://www.reveliolabs.com/companies/labelbox/employees",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 8,
+     "title": "Labelbox funding and valuation",
+     "source": "CB Insights",
+     "date": "",
+     "url": "https://www.cbinsights.com/company/labelbox/financials",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 10,
+   "slug": "mechanize",
+   "proposed_path": "/platforms/mechanize",
+   "name": "Mechanize",
+   "page_title": "Mechanize",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Mechanize",
+    "subtitle": "Builds RL environments and evals for frontier coding agents, where models do software engineering work and graders score the result.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "mechanize.work/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Guive Assadi, former chief of staff, describes himself as CEO (LinkedIn, via Business Insider, September 2026). Co-founder and former CEO Tamay Besiroglu moved to Google DeepMind. Co-founders: Tamay Besiroglu, Matthew Barnett and Ege Erdil.",
+     "refs": [
+      4,
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "April 2025, by former Epoch AI researchers.",
+     "refs": [
+      3,
+      5
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "About 35 people (Mechanize careers page, per search excerpt, December 2026). Business Insider reported that more than a dozen former Mechanize employees now work at Google.",
+     "refs": [
+      6,
+      4
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$9.1M at a $500M post-money valuation (April 24, 2026), from investors including Marco Mascorro, Adam D'Angelo and Devendra Chaplot. Backers also include Nat Friedman and Daniel Gross and Patrick Collison.",
+     "refs": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Google completed a talent deal with Mechanize, reportedly worth $1.5B+ in talks; final terms were not disclosed (Business Insider, September 11, 2026). The website remains live and lists open roles.",
+     "refs": [
+      4,
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Mechanize",
+    "sites": [
+     {
+      "label": "mechanize.work/",
+      "url": "https://www.mechanize.work/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Guive Assadi (per LinkedIn, via Business Insider)",
+    "founded": "2025",
+    "employees": "About 35 (company careers page, Dec 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Builds environments where coding agents carry out software engineering work, such as building a feature or debugging an unfamiliar codebase, and graders score performance for RL and evaluation.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Mission: simulated environments and evaluations that capture the full scope of ordinary work, aimed at automating labor.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Research and benchmarks: publishes GBA Eval, which tests whether coding agents can write a Game Boy Advance emulator from scratch in 24 hours, and essays on data quality.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "2026 change: after Google's talent deal, the company reportedly remains independent under a new CEO, but lost its co-founder CEO and many staff.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: loss of key people to Google; neither Google nor Mechanize made a primary announcement about the deal.",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Mechanize: environments and evals for frontier coding agents",
+     "source": "Mechanize",
+     "date": "",
+     "url": "https://www.mechanize.work/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Mechanize raises $9.1M",
+     "source": "Mechanize press release",
+     "date": "Apr 24, 2026",
+     "url": "https://www.mechanize.work/mechanize-raises-9-1m/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Announcing Mechanize, Inc.",
+     "source": "Mechanize press release",
+     "date": "Apr 17, 2025",
+     "url": "https://www.mechanize.work/announcing-mechanize-inc/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Google completed its talent deal for AI agents startup Mechanize",
+     "source": "Business Insider",
+     "date": "Sep 11, 2026",
+     "url": "https://www.businessinsider.com/google-completes-deal-for-ai-agents-startup-mechanize-2026-9",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Mechanize, a San Francisco startup (founded 2025)",
+     "source": "Business Insider",
+     "date": "Jul 2025",
+     "url": "https://www.businessinsider.com/mechanize-use-ai-automate-every-job-2025-7",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "What working at Mechanize is like",
+     "source": "Mechanize",
+     "date": "",
+     "url": "https://www.mechanize.work/what-working-here-is-like/",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 12,
+   "slug": "micro1",
+   "proposed_path": "/platforms/micro1",
+   "name": "micro1",
+   "page_title": "micro1",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "micro1",
+    "subtitle": "Data lab that trains frontier models and evaluates agents with expert human data, RL environments, and robotics demonstration data.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "micro1.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Ali Ansari, founder.",
+     "refs": [
+      4,
+      5
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2022 (directory; PitchBook). It began as an AI recruiting business and moved into expert training data.",
+     "refs": [
+      6,
+      5
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Core team of about 180 people, fully remote (CEO, October 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Expert network",
+     "value": "Tens of thousands of experts helping train models (CEO, October 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Series B of more than $100M at a $4B valuation, led by Dream Ventures with Microsoft and others (reported September 2026; priced after passing a $500M run rate). Earlier: $35M Series A at a $500M valuation (September 2025). About $141.6M raised in total (Caplight).",
+     "refs": [
+      4,
+      7,
+      8
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Passed a $1B annual run rate while remaining profitable (CEO, October 12, 2026).",
+     "refs": [
+      3,
+      7
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Frontier AI labs, Microsoft, Amazon and robotics companies such as 1X (Forbes, September 2026).",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Series B at $4B; passed $1B run rate; pays companies for operational data and workflows (2026); agreed to acquire OpenHands, an open-source AI agent platform, for more than $100M (December 21, 2026).",
+     "refs": [
+      3,
+      4,
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "micro1",
+    "sites": [
+     {
+      "label": "micro1.ai/",
+      "url": "https://www.micro1.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Ali Ansari (founder)",
+    "founded": "2022",
+    "employees": "Core team about 180, fully remote (CEO, Oct 2026); tens of thousands of experts (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Products: Realm (RL environments and frontier evaluations for AI labs), Cortex (evaluation and improvement layer for agentic AI in production) and a robotics data business built on expert demonstrations.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: the CEO describes a \"human 1st\" approach to expert care and says the company has stayed profitable through rapid growth.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "New data sources: micro1 pays companies for their operational data and workflows to train AI, and runs a robotics business that records real-world demonstrations.",
+     "refs": [
+      9,
+      1
+     ]
+    },
+    {
+     "text": "Acquisition: OpenHands brings an open-source agent platform whose real-world agent data micro1 plans to use for training environments and evaluations, and to combine with Cortex for enterprise agents.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Customers include frontier labs, large tech companies and robotics companies.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: very fast revenue growth and acquisitions raise integration and customer-concentration questions; valuation figures differ between the company ($4B) and some reports.",
+     "refs": [
+      4,
+      7
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "micro1: data lab to train frontier models and evaluate agents",
+     "source": "micro1",
+     "date": "",
+     "url": "https://www.micro1.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "micro1 acquires OpenHands",
+     "source": "micro1 blog",
+     "date": "Dec 21, 2026",
+     "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "CEO post: micro1 surpasses $1B annual run rate",
+     "source": "Ali Ansari on X",
+     "date": "Oct 12, 2026",
+     "url": "https://x.com/aliansarinik/status/2109680885650055250",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "This 25-year-old raised over $100 million for his AI data startup at a $4 billion valuation",
+     "source": "Forbes",
+     "date": "Sep 22, 2026",
+     "url": "https://www.forbes.com/sites/annatong/2026/09/22/this-25-year-old-raised-over-100-million-for-his-ai-data-startup-at-a-4-billion-valuation/",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 5,
+     "title": "How micro1 founder Ali Ansari built a $4.1 billion AI data company at 25",
+     "source": "Forbes",
+     "date": "Dec 3, 2026",
+     "url": "https://www.forbes.com/sites/noemi-kis/2026/12/03/how-micro1-founder-ali-ansari-built-a-41-billion-ai-data-company-at-25/",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 6,
+     "title": "micro1 in 2026 (San Francisco HQ, founded 2022)",
+     "source": "LeadWave / PitchBook (via search)",
+     "date": "",
+     "url": "https://getleadwave.io/dossier/micro1",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 7,
+     "title": "micro1 passes $1B run rate, prices Series B at $4B valuation",
+     "source": "FourWeekMBA",
+     "date": "Oct 12, 2026",
+     "url": "https://fourweekmba.com/ai-micro1-passes-1b-run-rate-prices-series-b-at-4b-valuation/",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 8,
+     "title": "micro1 valuation and funding history",
+     "source": "Caplight",
+     "date": "",
+     "url": "https://www.caplight.com/company/micro1",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 9,
+     "title": "micro1 newsroom (company data partnerships coverage)",
+     "source": "micro1",
+     "date": "",
+     "url": "https://www.micro1.ai/newsroom",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 13,
+   "slug": "patronus",
+   "proposed_path": "/platforms/patronus",
+   "name": "Patronus AI",
+   "page_title": "Patronus AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Patronus AI",
+    "subtitle": "Behavioral research lab for AI: studies how frontier models behave and fail, and turns findings into RL environments, simulations and training data.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "patronus.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Anand Kannappan, co-founder. Co-founder and CTO: Rebecca Qian.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2023; launched in September 2023 as an LLM evaluation company.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed. Researchers and engineers come from Meta Superintelligence Labs, Amazon AGI, Apple and Google (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$50M Series B led by Greenfield Partners (June 25, 2026); $70M raised in total, including a $17M Series A (May 2024) and $3M seed (September 2023). Valuation not publicly disclosed.",
+     "refs": [
+      2,
+      1,
+      4
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Not named on the company pages reviewed.",
+     "refs": []
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Series B and preview of its first Digital World Model for agent training and simulation (June 2026).",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Patronus AI",
+    "sites": [
+     {
+      "label": "patronus.ai/",
+      "url": "https://www.patronus.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Anand Kannappan (co-founder)",
+    "founded": "2023",
+    "employees": "Not publicly disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Studies model failures, including cases where a model finishes a task but does something unwanted, and builds environments that surface them.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Shift from static evaluation datasets to dynamic simulation environments for long-horizon agent tasks.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Digital World Models: language diffusion world models that predict environment behavior and steer agent actions across digital workflows.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Also offers data licensing: organizations can license their data to Patronus for research and training.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Publishes benchmarks and research, and a guide to AI training data startups.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Company: Patronus AI",
+     "source": "Patronus AI",
+     "date": "",
+     "url": "https://www.patronus.ai/company",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Announcing our $50M Series B",
+     "source": "Patronus AI blog",
+     "date": "Jun 25, 2026",
+     "url": "https://www.patronus.ai/blog/announcing-our-50m-series-b",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Patronus AI profile (HQ San Francisco)",
+     "source": "Built In San Francisco",
+     "date": "",
+     "url": "https://www.builtinsf.com/company/patronus-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Patronus AI funding and financials",
+     "source": "CB Insights",
+     "date": "",
+     "url": "https://www.cbinsights.com/company/patronus-ai/financials",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 14,
+   "slug": "proximal",
+   "proposed_path": "/platforms/proximal",
+   "name": "Proximal",
+   "page_title": "Proximal",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Proximal",
+    "subtitle": "Research and engineering company that turns real-world data such as agent traces into evaluations, targeted post-training data and RL environments, starting with software engineering.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "proximal.ai/ (San Francisco, CA)",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Calvin Chen, co-founder and CEO.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2025 (directory; Sacra). Announced publicly on June 23, 2026.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Small team of researchers and engineers from Cursor, Google DeepMind, Meta Superintelligence, Prime Intellect, Citadel and Jane Street (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$15M seed led by General Catalyst at a $300M valuation, with SV Angel, Chemistry and others (announced September 29, 2026).",
+     "refs": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "$200M in annualized revenue (company, September 2026).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Frontier labs and enterprises, for training coding agents (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Public launch (June 2026); seed round and expansion beyond software engineering into other domains (September 2026).",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Proximal",
+    "sites": [
+     {
+      "label": "proximal.ai/",
+      "url": "https://www.proximal.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Calvin Chen (co-founder)",
+    "founded": "2025",
+    "employees": "Small team (company); exact count not disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Core belief: data complex enough to teach frontier models is bottlenecked by research, systems and software, not by domain experts; Proximal says it is not a recruiting firm or talent marketplace.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Builds systems that turn unstructured real-world data into evaluations that expose capability gaps, then use those signals to generate targeted post-training data.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Started with software engineering and says it reached $200M annualized revenue.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Expanding into other domains such as drug design, chip design and rewriting legacy software.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Automation: invests in synthetic code generation, rubric generation and agentic QA, and runs large numbers of agents in parallel.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "New Frontiers for Proximal",
+     "source": "Proximal blog",
+     "date": "Sep 29, 2026",
+     "url": "https://www.proximal.ai/blog/new-frontiers/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Announcing Proximal (San Francisco)",
+     "source": "Proximal blog",
+     "date": "Jun 23, 2026",
+     "url": "https://www.proximal.ai/blog/proximal/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Proximal profile (San Francisco, founded 2025)",
+     "source": "Sacra",
+     "date": "",
+     "url": "https://sacra.com/c/proximal/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Proximal funding FAQs (CEO Calvin Chen)",
+     "source": "FundedIQ",
+     "date": "",
+     "url": "https://fundediq.co/proximal-proximal-ai-funding/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Proximal valuation and funding",
+     "source": "PitchBook (via search)",
+     "date": "",
+     "url": "https://pitchbook.com/profiles/company/1239537-07",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 15,
+   "slug": "sama",
+   "proposed_path": "/platforms/sama",
+   "name": "Sama (formerly Samasource)",
+   "page_title": "Sama (formerly Samasource)",
+   "status_flag": "Reported liquidation / wind-down, November 2026",
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Sama",
+    "subtitle": "Managed data annotation and labeling, model evaluation and preference data. TIME reported in November 2026 that Sama was winding down and liquidating its assets.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "sama.com/ (still online on December 22, 2026)",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US",
+     "refs": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Wendy Gonzalez.",
+     "refs": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2008, by Leila Janah, as a non-profit; became a hybrid for-profit model in 2019. Formerly Samasource.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed for 2026. LinkedIn lists the band 1,001–5,000.",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "US$70M round led by CDPQ (2021).",
+     "refs": [
+      7
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "TIME reported on November 9, 2026 that Sama was winding down operations and liquidating assets, citing a letter to creditors dated November 6; Wikipedia says the wind-down was due to financial difficulties caused by ongoing litigation.",
+     "refs": [
+      2,
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Sama (formerly Samasource)",
+    "sites": [
+     {
+      "label": "sama.com/",
+      "url": "https://www.sama.com/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Wendy Gonzalez",
+    "founded": "2008",
+    "employees": "Not publicly disclosed for 2026; LinkedIn band 1,001–5,000"
+   },
+   "strategy": [
+    {
+     "text": "Delivers human-verified annotation, validation and evaluation for image, video, 3D point cloud and text data, including instruction following and preference ranking.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Impact-sourcing model: broke large projects into small tasks done by workers in developing countries, and operated as a public benefit company.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Controversies: a TIME investigation found Kenyan workers labeling toxic content for OpenAI's safety system for under $2 an hour; former moderators filed labor lawsuits against Sama and Meta.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Status risk: reported liquidation in November 2026. The directory currently lists Sama as active; this should be reviewed.",
+     "refs": [
+      2,
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Sama company profile (San Francisco, founded 2008)",
+     "source": "Wikipedia",
+     "date": "",
+     "url": "https://en.wikipedia.org/wiki/Sama_(company)",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Exclusive: Former Meta and OpenAI contractor Sama liquidates, citing lawsuits",
+     "source": "TIME",
+     "date": "Nov 9, 2026",
+     "url": "https://time.com/article/2026/11/09/sama-ai-data-liquidates-lawsuits-meta/",
+     "link_check": "HTTP 406 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 3,
+     "title": "Sama: data annotation and labeling company",
+     "source": "Sama",
+     "date": "",
+     "url": "https://www.sama.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Sama locations (San Francisco)",
+     "source": "Sama",
+     "date": "",
+     "url": "https://www.sama.com/contact-us",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Meet our team (leadership)",
+     "source": "Sama",
+     "date": "",
+     "url": "https://www.sama.com/our-team",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Sama LinkedIn company page",
+     "source": "LinkedIn",
+     "date": "",
+     "url": "https://cr.linkedin.com/company/sama-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 7,
+     "title": "CDPQ leads US$70 million financing round in Sama",
+     "source": "Newswire",
+     "date": "Nov 4, 2021",
+     "url": "https://www.newswire.ca/news-releases/cdpq-leads-us-70-million-financing-round-in-sama-an-ai-training-data-platform-854022536.html",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 17,
+   "slug": "snorkel",
+   "proposed_path": "/platforms/snorkel",
+   "name": "Snorkel AI",
+   "page_title": "Snorkel AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Snorkel AI",
+    "subtitle": "Frontier AI data lab that builds expert data, environments, evaluation frameworks and custom solutions for frontier models and agentic AI.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "snorkel.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (per directory; one tracker lists Redwood City)",
+     "refs": [
+      7,
+      6
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Alex Ratner, co-founder. Co-founders include Henry Ehrenberg, Braden Hancock, Paroma Varma and Chris Ré.",
+     "refs": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2019, out of the Stanford AI Lab, building on the 2017 Snorkel research on data programming and weak supervision.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. LinkedIn lists the band 201–500. Third-party estimates: about 863 (Revelio Labs, March 2026) and about 1,102 (Revelio Labs, June 2026).",
+     "refs": [
+      8,
+      9
+     ]
+    },
+    {
+     "label": "Research output",
+     "value": "250+ publications, with awards at NeurIPS, ICML, ICLR, VLDB and others (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$350M Series E at a $3.5B valuation, co-led by Insight Partners and S32 (September 22, 2026). Earlier: $100M Series D at a $1.3B valuation (May 2025). About $585M raised in total.",
+     "refs": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Annualized revenue run rate of $375M, up more than 18x since launching its data-as-a-service offering about a year earlier (company, September 2026).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Leading frontier labs, hyperscalers, neolabs, vertical AI leaders, enterprises and U.S. government agencies (company).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Series E at $3.5B (September 2026); Senior SWE-bench released with Princeton and UW-Madison researchers (July 2026); expanded Open Benchmarks Grants (2026).",
+     "refs": [
+      1,
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Snorkel AI",
+    "sites": [
+     {
+      "label": "snorkel.ai/",
+      "url": "https://snorkel.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Alex Ratner (co-founder)",
+    "founded": "2019",
+    "employees": "Not officially disclosed; LinkedIn band 201–500; third-party estimates about 860–1,100 (2026)"
+   },
+   "strategy": [
+    {
+     "text": "Snorkel calls itself the frontier AI data lab. Its platform, research and embedded delivery model produce datasets, environments, evaluation frameworks and custom solutions.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Thesis (\"Data 2.0\"): as models reach expert level, progress depends on complex, targeted data and environments rather than volume, which Snorkel treats as a research problem rather than a staffing one.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Differentiator: a human-AI loop in which specialized AI models and agents, sometimes hundreds per task type, speed up expert work, while human feedback is used to keep improving those agents.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Customers span frontier labs, hyperscalers, enterprises and U.S. government agencies.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Growth: more than 18x growth in about a year after launching data-as-a-service, reaching a $375M run rate by September 2026.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Research and openness: publishes benchmarks and funds open benchmarking through its Open Benchmarks Grants.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About Snorkel AI: The Frontier AI Data Lab",
+     "source": "Snorkel AI",
+     "date": "",
+     "url": "https://snorkel.ai/company/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Snorkel AI Raises $350M to Scale the Data Factory for Frontier AI",
+     "source": "Snorkel AI press release",
+     "date": "Sep 22, 2026",
+     "url": "https://snorkel.ai/?p=19869",
+     "link_check": "Loads (200) after redirect to https://snorkel.ai/press/snorkel-ai-raises-350m-to-scale-the-data-factory-for-frontier-ai/"
+    },
+    {
+     "n": 3,
+     "title": "Data 2.0 and the research era of AI data",
+     "source": "Snorkel AI (Alex Ratner)",
+     "date": "Sep 22, 2026",
+     "url": "https://research.snorkel.ai/thoughts/data-2-0-and-the-research-era-of-ai-data/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Snorkel AI revenue, valuation and funding",
+     "source": "Sacra",
+     "date": "",
+     "url": "https://sacra.com/c/snorkel/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Snorkel AI funding: every round, investor, and valuation",
+     "source": "RevenueMemo",
+     "date": "Oct 4, 2026",
+     "url": "https://www.revenuememo.com/p/snorkel-ai-funding",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Snorkel AI contact (San Francisco office)",
+     "source": "Snorkel AI",
+     "date": "",
+     "url": "https://snorkel.ai/contact/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 7,
+     "title": "Snorkel AI stock, valuation and news",
+     "source": "StockAnalysis",
+     "date": "Nov 5, 2026",
+     "url": "https://stockanalysis.com/private/snorkel-ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 8,
+     "title": "Snorkel AI LinkedIn company page",
+     "source": "LinkedIn",
+     "date": "",
+     "url": "https://www.linkedin.com/company/snorkel-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 9,
+     "title": "Snorkel AI number of employees",
+     "source": "Revelio Labs",
+     "date": "",
+     "url": "https://www.reveliolabs.com/companies/snorkel-ai/employees",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 18,
+   "slug": "superannotate",
+   "proposed_path": "/platforms/superannotate",
+   "name": "SuperAnnotate",
+   "page_title": "SuperAnnotate",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "SuperAnnotate",
+    "subtitle": "Annotation platform plus a vetted expert network and managed labeling for building, evaluating and aligning frontier AI.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "superannotate.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (moved headquarters to Silicon Valley in January 2019)",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Vahan Petrosyan, co-founder. Co-founders: Davit Badalyan (CTO) and Jason Liang (CBO). COO: Russel Mathias.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "August 2018, by brothers Tigran and Vahan.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Expert network",
+     "value": "Thousands of rigorously vetted experts (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$50M raised through Series B: $36M Series B led by Socium Ventures (November 2024) plus $13.5M from Dell Technologies Capital (June 2025). Valuation not publicly disclosed.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Databricks and ServiceNow (company); named 2025 Databricks Customer Impact Partner of the Year.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "SuperAnnotate",
+    "sites": [
+     {
+      "label": "superannotate.com/",
+      "url": "https://www.superannotate.com/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Vahan Petrosyan (co-founder)",
+    "founded": "2018",
+    "employees": "Not publicly disclosed; thousands of vetted experts (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Combines annotation software with a vetted expert network and managed operations for annotation, evaluation and reinforcement learning.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Started with image annotation tools (2020) and launched GenAI software for fine-tuning LLMs in August 2023.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Backed by NVIDIA, Dell Technologies Capital, Databricks Ventures, Cox Enterprises and others.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Enterprise focus: works with enterprise and frontier research teams, including Databricks Mosaic AI.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About SuperAnnotate (founded 2018)",
+     "source": "SuperAnnotate",
+     "date": "",
+     "url": "https://www.superannotate.com/company",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "SuperAnnotate AI, Inc. SEC filing (San Francisco)",
+     "source": "SEC EDGAR",
+     "date": "",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002005024",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 20,
+   "slug": "taste-labs",
+   "proposed_path": "/platforms/taste-labs",
+   "name": "Taste Labs",
+   "page_title": "Taste Labs",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Taste Labs",
+    "subtitle": "Hybrid research lab and infrastructure company building expert \"taste\" data, evaluations and tools for subjective domains such as design.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "tastelabs.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (careers list San Francisco; one article calls it a New York company)",
+     "refs": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Thais Castello Branco, founder and CEO (former Exa growth lead).",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2026; emerged from stealth in June 2026.",
+     "refs": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Team of 20 (June 2026).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$18.5M seed co-led by CRV and Amplify Partners, with Latitud (June 2026). Valuation not publicly disclosed.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Says it works with the top frontier labs, and with app-layer, coding-agent and creative technology companies.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Launch out of stealth with seed funding (June 2026); launched a design Search API for AI agents.",
+     "refs": [
+      2,
+      5
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Taste Labs",
+    "sites": [
+     {
+      "label": "tastelabs.com/",
+      "url": "https://tastelabs.com/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Thais Castello Branco (founder)",
+    "founded": "2026",
+    "employees": "Team of 20 (June 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Mission to \"end AI slop\": measure, classify and codify subjective domains into data that models can learn from, starting with design.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Argument: RLHF trained on broad user preferences pushes models toward average, bland output; Taste Labs focuses on feedback from people with strong judgment.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Sells preference datasets, reasoning data, rubrics and evaluation environments to frontier labs, and verification software to application companies.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Products for agents and apps, such as Taste Engine design search, provide context, evaluation and verification.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Risk: early-stage company in a niche category; customer names not disclosed.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Taste Labs: the taste layer for AI",
+     "source": "Taste Labs",
+     "date": "",
+     "url": "https://tastelabs.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Taste Labs emerges from stealth with $18.5m",
+     "source": "The Source Code",
+     "date": "Jun 17, 2026",
+     "url": "https://www.the-sourcecode.com/startups/taste-labs-emerges-from-stealth-with-185m-to-sell-judgment-to-an-ai-industry-drowning-in-its-own-output",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Taste Labs company profile (founder and CEO)",
+     "source": "f4.fund",
+     "date": "",
+     "url": "https://f4.fund/startups/tastelabs",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 4,
+     "title": "Taste Labs profile (San Francisco, founded 2026)",
+     "source": "Caplight",
+     "date": "",
+     "url": "https://www.caplight.com/company/tastelabs",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Taste Labs launches design Search API for AI agents",
+     "source": "InternetNews",
+     "date": "",
+     "url": "https://www.internetnews.com/enterprise/taste-labs-launches-design-search-api-for-ai-agents-with-plans-starting-at-19/",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 21,
+   "slug": "turing",
+   "proposed_path": "/platforms/turing",
+   "name": "Turing",
+   "page_title": "Turing",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Turing",
+    "subtitle": "Supplies frontier AI labs with expert data, evaluations and RL environments in software engineering, enterprise knowledge work and STEM, and builds agentic AI systems for Fortune 500 companies.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "turing.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (548 Market Street, per company site)",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Jonathan Siddharth, co-founder. Co-founder: Vijay Krishnan (Head of Growth).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2018, as a platform for vetted remote software engineers; later shifted toward supplying human expertise to frontier AI labs.",
+     "refs": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. Third-party figures: 500+ (Silicon Valley Invest Club, August 2026); LinkedIn band 1,001–5,000 (Clarity).",
+     "refs": [
+      5,
+      6
+     ]
+    },
+    {
+     "label": "Expert network",
+     "value": "5M+ domain experts (company claim, December 2026); more than 4 million engineers, data scientists and STEM experts (company, March 2025).",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$111M Series E at a $2.2B valuation, led by Khazanah Nasional Berhad (March 2025). Total funding $225M (company). No newer round found.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Sacra estimates $350M annualized revenue at the end of 2025. The company said it was profitable in March 2025.",
+     "refs": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Turing says it works with 9/9 frontier labs. Sacra names OpenAI, Google, Anthropic and Meta as key clients.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Launched Turing Frontier, giving AI labs access to elite US professionals across software engineering, STEM, finance, legal, medicine and other fields (April 9, 2026).",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Turing",
+    "sites": [
+     {
+      "label": "turing.com/",
+      "url": "https://www.turing.com/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Jonathan Siddharth (co-founder)",
+    "founded": "2018",
+    "employees": "Not officially disclosed; 5M+ domain experts (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Two business lines: Turing AGI Advancement supplies frontier labs with data, evaluations and RL environments, and Turing Intelligence builds and deploys agentic AI systems for Fortune 500 enterprises.",
+     "refs": [
+      2,
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: an AI-powered vetting and matching engine built on its talent network, plus the fine-tuning platform ALAN for evaluations, fine-tuning and RL.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Turing says it is the largest and longest-running data provider in software engineering, and that working on both frontier research and enterprise deployment lets deployment signals feed back into better data.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Pivot: revenue growth came mainly from moving away from pure remote-developer staffing toward supplying human intelligence to frontier AI labs (Sacra).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "2026 shift: Turing Frontier extends expert sourcing from engineers to senior professionals in finance, law, medicine, science and other knowledge work.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: competes with Mercor, Surge and Scale for frontier-lab budgets, and headcount and revenue figures come from third-party estimates.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About Turing (headquartered in San Francisco)",
+     "source": "Turing",
+     "date": "",
+     "url": "https://www.turing.com/company",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Turing raises $111M Series E at a $2.2B valuation",
+     "source": "Turing press release (Business Wire)",
+     "date": "Mar 6, 2025",
+     "url": "https://www.turing.com/press/turing-111-million-series-e",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Turing revenue, valuation and funding",
+     "source": "Sacra",
+     "date": "",
+     "url": "https://sacra.com/c/turing/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Turing Announces Turing Frontier, Connecting AI Labs with Elite Domain Experts",
+     "source": "Business Wire via Yahoo Finance",
+     "date": "Apr 9, 2026",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/turing-announces-turing-frontier-connecting-130000881.html",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Turing company profile (employees 500+)",
+     "source": "Silicon Valley Invest Club",
+     "date": "Aug 2026",
+     "url": "https://siliconvalleyinvestclub.com/companies/turing/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Turing stock and company overview",
+     "source": "Clarity",
+     "date": "Dec 11, 2026",
+     "url": "https://www.clarity.com/browse-companies/turing-stock",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 22,
+   "slug": "uber-ai-solutions",
+   "proposed_path": "/platforms/uber-ai-solutions",
+   "name": "Uber AI Solutions",
+   "page_title": "Uber AI Solutions",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Uber AI Solutions",
+    "subtitle": "Uber's AI data division: data collection, annotation, human-in-the-loop validation and evaluation for frontier labs, robotics and enterprises.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "uber.com/ai-solutions",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (headquarters of Uber Technologies)",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Leadership",
+     "value": "Division of Uber; Uber CEO is Dara Khosrowshahi. Megha Yethadka was named GM and Head of Uber AI Solutions in June 2025. Two division leaders left in mid-2026 (Bloomberg, via search). Current head not confirmed.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "Division of Uber (Uber founded 2009 per directory; Uber's own release says it started in 2010). Expanded as Uber AI Solutions in June 2025.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not disclosed for the division.",
+     "refs": []
+    },
+    {
+     "label": "Contributor network",
+     "value": "Global network of over 10 million contributors and specialized experts (company, as of March 2026).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Part of Uber Technologies, Inc. (NYSE: UBER).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Two leaders in the AI data unit left the company around July 2026 (reported).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Uber AI Solutions",
+    "sites": [
+     {
+      "label": "uber.com/ai-solutions",
+      "url": "https://www.uber.com/us/en/ai-solutions/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Division of Uber (Uber CEO Dara Khosrowshahi); division head not confirmed",
+    "founded": "Division of Uber (2009)",
+    "employees": "Not disclosed for the division; 10M+ contributor network (company claim, Mar 2026)"
+   },
+   "strategy": [
+    {
+     "text": "Offers Uber's internal capabilities in data collection, labeling, testing and localization to AI labs and enterprises.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Global digital task platform connecting enterprises to talent including experts in coding, finance, law, science and linguistics, extending Uber's gig-work model into AI.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Data foundry: ready-to-use and custom-collected audio, video, image and text datasets.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Agentic and physical AI: tools and data for training AI agents, and support for autonomous vehicles and robotics.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: Uber's identity, verification, payments and quality-control infrastructure at global scale.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Risk: leadership turnover in the unit in 2026.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Uber AI Solutions: real-world data at global scale",
+     "source": "Uber",
+     "date": "",
+     "url": "https://www.uber.com/us/en/ai-solutions/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Uber expands AI data platform, Uber AI Solutions",
+     "source": "Uber Investor Relations",
+     "date": "Jun 20, 2025",
+     "url": "https://investor.uber.com/news-events/news/press-release-details/2025/Uber-Expands-AI-Data-Platform-to-Power-Next-Gen-Enterprise-and-AI-Lab-Needs",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Uber removes two leaders from AI growth unit",
+     "source": "Bloomberg via Yahoo Finance",
+     "date": "Jul 2, 2026",
+     "url": "https://finance.yahoo.com/technology/ai/articles/uber-removes-two-leaders-ai-135737200.html",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 23,
+   "slug": "datasaur",
+   "proposed_path": "/platforms/datasaur",
+   "name": "Datasaur",
+   "page_title": "Datasaur",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Datasaur",
+    "subtitle": "Data Studio labeling platform for text and NLP; the company now leads with private, on-premise AI and agents for enterprises and government.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "datasaur.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Francisco, California, US (Y Combinator). The directory says \"San Francisco Bay Area, exact city not stated\".",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Ivan Lee, founder and CEO.",
+     "refs": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2019 (YC Winter 2020), as NLP data labeling software.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Team size 60 (Y Combinator profile).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Raised $8M from investors including Initialized Capital (company About page). CB Insights lists about $8.95M over six rounds. Valuation not publicly disclosed.",
+     "refs": [
+      2,
+      5
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Google, Netflix, Qualtrics, Spotify, the FBI and others (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Positions itself as an AI lab for private enterprise AI, installing open-weights models behind customer firewalls; Data Studio labeling remains available.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Datasaur",
+    "sites": [
+     {
+      "label": "datasaur.ai/",
+      "url": "https://datasaur.ai/"
+     }
+    ],
+    "hq": "San Francisco, CA, US",
+    "ceo": "Ivan Lee (founder)",
+    "founded": "2019",
+    "employees": "Team size 60 (Y Combinator)"
+   },
+   "strategy": [
+    {
+     "text": "Started as a labeling interface for NLP teams, built by a founder who had managed training-data collection at Apple.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Shift: now leads with private AI, deploying open-weights models and agents on customer infrastructure for regulated sectors such as legal, healthcare, finance and government.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Data Studio labeling platform is still offered, linked from the homepage.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: security and compliance, keeping sensitive data on customer servers.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Risk: labeling is no longer the main product, so its role as an AI training platform is narrower than before.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Datasaur: private LLMs and secure enterprise AI",
+     "source": "Datasaur",
+     "date": "",
+     "url": "https://datasaur.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "About Datasaur: our mission for private AI",
+     "source": "Datasaur",
+     "date": "",
+     "url": "https://datasaur.ai/about",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Datasaur company profile (San Francisco, YC W20, founder and CEO Ivan Lee)",
+     "source": "Y Combinator",
+     "date": "",
+     "url": "https://www.ycombinator.com/companies/datasaur",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Datasaur founder page",
+     "source": "Datasaur",
+     "date": "",
+     "url": "https://datasaur.ai/about-founder",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Datasaur funding and financials",
+     "source": "CB Insights",
+     "date": "",
+     "url": "https://www.cbinsights.com/company/datasaur/financials",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 24,
+   "slug": "imerit",
+   "proposed_path": "/platforms/imerit",
+   "name": "iMerit",
+   "page_title": "iMerit",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "iMerit",
+    "subtitle": "Data annotation, RLHF, fine-tuning and model evaluation services, with strengths in computer vision, healthcare AI and generative AI evaluation. Acquired by EXL in August 2026.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "imerit.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "San Jose, California, US (Silicon Valley HQ, 160 West Santa Clara St.); office in New Orleans.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Radha Ramaswami Basu, founder. After the acquisition she joined EXL as Executive Vice President, Head of iMerit.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2012, by Radha Basu.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Ownership",
+     "value": "Wholly owned by EXL (ExlService Holdings, NASDAQ: EXLS) since August 3, 2026. Reported deal value $310M (Business Standard).",
+     "refs": [
+      1,
+      4,
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "EXL completed its acquisition of iMerit on August 3, 2026.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "iMerit",
+    "sites": [
+     {
+      "label": "imerit.ai/",
+      "url": "https://imerit.ai/"
+     }
+    ],
+    "hq": "San Jose, CA, US",
+    "ceo": "Radha Ramaswami Basu (founder; EVP, Head of iMerit at EXL)",
+    "founded": "2012",
+    "employees": "Not publicly disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Services span generative AI evaluation, RLHF, chain-of-thought reasoning, agent evaluation, red-teaming and asset packs for RL gyms, plus computer vision annotation.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Domain expertise in autonomous mobility, healthcare AI (radiology, digital pathology), robotics and agriculture.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Platform: Ango Hub annotation platform, including 3D multi-sensor fusion.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Acquisition: EXL described the deal as a pivot toward vertically specialized AI and foundation model training.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Social mission roots: linked to the Anudip Foundation, founded by Radha Basu in 2007.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "EXL completes acquisition of iMerit (Aug 3, 2026)",
+     "source": "iMerit press release",
+     "date": "Aug 3, 2026",
+     "url": "https://imerit.ai/press/exl-completes-acquisition-of-imerit-accelerating-enterprise-ai-leadership/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "iMerit about (Silicon Valley HQ, San Jose)",
+     "source": "iMerit",
+     "date": "",
+     "url": "https://imerit.ai/about-us/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "EXL to acquire iMerit",
+     "source": "EXL newsroom",
+     "date": "2026",
+     "url": "https://www.exlservice.com/about/newsroom/exl-to-acquire-imerit-advancing-its-leadership-in-enterprise-ai-by-adding-foundation-model-expertise-and-technology",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "EXL sees iMerit as gateway to foundation model training",
+     "source": "Business Standard",
+     "date": "Jun 29, 2026",
+     "url": "https://www.business-standard.com/companies/people/exl-sees-imerit-as-gateway-to-foundation-model-training-rohit-kapoor-126062800408_1.html",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 25,
+   "slug": "deepen-ai",
+   "proposed_path": "/platforms/deepen-ai",
+   "name": "Deepen AI",
+   "page_title": "Deepen AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Deepen AI",
+    "subtitle": "Annotation and labeling tools and services, sensor-fusion ground truth for physical AI, and data services for autonomy and robotics.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "deepen.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Santa Clara, California, US (2445 Augustine Dr.)",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Mohammad Musa, CEO and co-founder.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2017 (January 2017 per RobotToday).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. One profile lists 282.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Seed round led by Majlis Advisory (March 2026). Amount not disclosed on the company post.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Autonomy and robotics teams (automotive, robotics, energy).",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Seed round to scale sensor-fusion ground truth for physical AI (March 2026).",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Deepen AI",
+    "sites": [
+     {
+      "label": "deepen.ai/",
+      "url": "https://www.deepen.ai/"
+     }
+    ],
+    "hq": "Santa Clara, CA, US",
+    "ceo": "Mohammad Musa (co-founder)",
+    "founded": "2017",
+    "employees": "Not officially disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Focus on production-grade, sensor-fusion ground truth for physical AI, covering calibration, collection, curation, annotation and validation.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Sells both tools and services (\"as a service\" offerings) to autonomy and robotics teams.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: safety evidence and auditability for safety-critical programs.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Engages with industry standardization efforts such as Safety Pool, ASAM and the Autoware Foundation.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Deepen AI announces seed round led by Majlis Advisory",
+     "source": "Deepen AI blog",
+     "date": "Mar 12, 2026",
+     "url": "https://www.deepen.ai/blog/deepen-ai-announces-seed-round-led-by-majlis-advisory-to-scale-sensor-fusion-ground-truth-for-physical-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Deepen AI contact (headquarters Santa Clara)",
+     "source": "Deepen AI",
+     "date": "",
+     "url": "https://www.deepen.ai/contact/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Deepen AI company overview",
+     "source": "RobotToday",
+     "date": "Dec 16, 2026",
+     "url": "https://robottoday.com/suppliers-discovery/deepen-ai-inc",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Deepen AI company profile",
+     "source": "Caplight",
+     "date": "Mar 8, 2026",
+     "url": "https://www.caplight.com/company/deepen",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 26,
+   "slug": "collinear",
+   "proposed_path": "/platforms/collinear",
+   "name": "Collinear AI",
+   "page_title": "Collinear AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Collinear AI",
+    "subtitle": "Research-led lab building realistic RL environments, verifiers, training data and private evaluations for frontier labs and enterprises.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "collinear.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Sunnyvale, California, US (company About page); opening a San Francisco office.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Nazneen Rajani, co-founder (former post-training research lead at Hugging Face and Salesforce Research). Co-founder: Soumyadeep Bakshi.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2024.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. LinkedIn lists the band 11–50.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Not confirmed. One database lists $18M raised, including a $15M round in January 2024.",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Says it is trusted by leading frontier labs; offers private evals for Fortune 500 enterprises.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Scale claims",
+     "value": "100+ runnable environments, 500B+ tokens of agent training data generated (company).",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Collinear AI",
+    "sites": [
+     {
+      "label": "collinear.ai/",
+      "url": "https://collinear.ai/"
+     }
+    ],
+    "hq": "Sunnyvale, CA, US",
+    "ceo": "Nazneen Rajani (co-founder)",
+    "founded": "2024",
+    "employees": "Not officially disclosed; LinkedIn band 11–50"
+   },
+   "strategy": [
+    {
+     "text": "Builds realistic simulation environments (\"simulation labs\") with tasks, scenario data, tools and simulated users for training and evaluating agents.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Research-first: researcher-founded and staffed, working on long-horizon agents, simulated users, reward design and verifier reliability.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Enterprise offer: private evals that test models and agent configurations on a company's own workflows.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: dynamic, multi-turn evaluation instead of static prompts.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Collinear AI: simulation lab for training data and RL",
+     "source": "Collinear AI",
+     "date": "",
+     "url": "https://collinear.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "About Collinear AI (Sunnyvale headquarters)",
+     "source": "Collinear AI",
+     "date": "",
+     "url": "https://collinear.ai/about-us",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Collinear: RL environment vendor profile",
+     "source": "RL List",
+     "date": "Jun 7, 2026",
+     "url": "https://www.rl-list.com/vendors/collinear",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Collinear AI LinkedIn company page",
+     "source": "LinkedIn",
+     "date": "",
+     "url": "https://www.linkedin.com/company/collinearai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Collinear AI company profile, headcount and funding",
+     "source": "Inven",
+     "date": "",
+     "url": "https://www.inven.ai/data/companies/collinear-ai",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 27,
+   "slug": "centaur-labs",
+   "proposed_path": "/platforms/centaur-labs",
+   "name": "Centaur Labs (Centaur.ai)",
+   "page_title": "Centaur Labs (Centaur.ai)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Centaur Labs",
+    "subtitle": "Expert annotation, mainly for medical and scientific data, using competitions among experts and AI models and performance-weighted aggregation.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "centaur.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Boston, Massachusetts, US",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Erik Duhaime, co-founder and CEO. Co-founder and CTO: Zach Rausnitz.",
+     "refs": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2017, out of research at the MIT Center for Collective Intelligence; received MIT Sandbox funding in 2017.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Expert network",
+     "value": "100,000+ subject matter experts (company, December 2026); tens of thousands of app users in 2023 (MIT News).",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$16M+ Series B led by SignalFire (October 2024), with Matrix, Accel, Susa, Omega, Y Combinator, Samsung Next and Alumni Ventures. Valuation not publicly disclosed.",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Published CLEAR-Bench and RETOLD-Bench evaluations on health questions (2026).",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Centaur Labs (Centaur.ai)",
+    "sites": [
+     {
+      "label": "centaur.ai/",
+      "url": "https://centaur.ai/"
+     }
+    ],
+    "hq": "Boston, MA, US",
+    "ceo": "Erik Duhaime (co-founder)",
+    "founded": "2017",
+    "employees": "Not publicly disclosed; 100,000+ subject matter experts (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Turns annotation into a competition: experts and AI models label independently, are scored on performance, and the best signals are aggregated.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "DiagnosUs app: medical experts classify medical data, such as skin lesions or heart sounds, and earn small cash prizes when accurate.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Differentiator: trusts opinions based on measured performance rather than credentials, and combines complementary experts.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Focus on high-stakes domains such as health AI, medical devices, life sciences and insurance.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Research: publishes benchmarks comparing crowd preferences, clinician reviews and model judges.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Centaur.ai: expert data annotation for healthcare AI",
+     "source": "Centaur.ai",
+     "date": "",
+     "url": "https://centaur.ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Gamifying medical data labeling to advance AI",
+     "source": "MIT News",
+     "date": "Jun 28, 2023",
+     "url": "https://news.mit.edu/2023/gamifying-medical-data-labeling-ai-0628",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "About Centaur.ai",
+     "source": "Centaur.ai",
+     "date": "",
+     "url": "https://centaur.ai/about",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Centaur.ai leadership (via search summary)",
+     "source": "Crustdata / company pages",
+     "date": "",
+     "url": "https://profiles.crustdata.com/company/centaur-labs",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Centaur Labs closes $16M+ Series B funding round (Boston, MA-based)",
+     "source": "FinSMEs",
+     "date": "Oct 10, 2024",
+     "url": "https://www.finsmes.com/2024/10/centaur-labs-closes-16m-series-b-funding-round.html",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 28,
+   "slug": "innodata",
+   "proposed_path": "/platforms/innodata",
+   "name": "Innodata",
+   "page_title": "Innodata",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Innodata",
+    "subtitle": "Publicly listed provider of generative AI training data, annotation, fine-tuning, RLHF, evaluation and RL environments, plus enterprise and federal AI services.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "innodata.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Ridgefield Park, New Jersey, US (55 Challenger Road)",
+     "refs": [
+      2,
+      5
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Rahul Singhal, President and CEO since September 30, 2026. Former CEO Jack Abuhoff is Executive Chairman.",
+     "refs": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "1988.",
+     "refs": [
+      8
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "10,107 employees, 10,020 of them full-time, as of December 31, 2025 (annual report).",
+     "refs": [
+      6
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Public company listed on Nasdaq (INOD).",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Q3 2026 revenue $95.6M, up 53% year over year. Full-year 2026 revenue growth guidance raised to 42% or more. FY2025 revenue $251.7M.",
+     "refs": [
+      4,
+      7
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Serves AI model builders and enterprises. In Q3 2026 a customer that was under 5% of revenue a year earlier became its largest customer, and it added five new logos.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "CEO transition from Jack Abuhoff to Rahul Singhal (September 30, 2026); record quarterly revenue; customer diversification.",
+     "refs": [
+      3,
+      4
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Innodata",
+    "sites": [
+     {
+      "label": "innodata.com/",
+      "url": "https://innodata.com/"
+     }
+    ],
+    "hq": "Ridgefield Park, NJ, US",
+    "ceo": "Rahul Singhal (since Sep 30, 2026)",
+    "founded": "1988",
+    "employees": "10,107 employees (Dec 31, 2025, annual report)"
+   },
+   "strategy": [
+    {
+     "text": "Offers multimodal data collection, annotation, supervised fine-tuning, RLHF and DPO, benchmarks, model safety and red-teaming, and off-the-shelf datasets.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Agentic AI: builds RL environments for agent training, agentic code evaluation, and agent evaluation and observability.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Physical AI and federal: provides robotics and sensor data services and AI solutions for U.S. government missions.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Enterprise AI: consulting, data and AI engineering, copilots and agent implementation for enterprises.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Diversification: management highlighted that a newer customer grew to match its largest customer in Q3 2026, reducing reliance on a few large customers.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: revenue concentration among a limited number of customers, and programs that customers can reduce or cancel (company risk factors).",
+     "refs": [
+      4
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Generative AI training services and enterprise AI solutions",
+     "source": "Innodata",
+     "date": "",
+     "url": "https://innodata.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Innodata contact (headquarters Ridgefield Park, NJ)",
+     "source": "Innodata",
+     "date": "",
+     "url": "https://innodata.com/contact-us/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Innodata executive management",
+     "source": "Innodata Investor Relations",
+     "date": "",
+     "url": "https://investor.innodata.com/governance/executive-management/default.aspx",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Innodata reports record third quarter 2026 results",
+     "source": "Innodata Investor Relations",
+     "date": "Nov 5, 2026",
+     "url": "https://investor.innodata.com/news/news-details/2026/Innodata-Reports-Record-Third-Quarter-2026-Results/default.aspx",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Innodata Inc. SEC filing (Ridgefield Park, NJ)",
+     "source": "SEC EDGAR",
+     "date": "",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903651",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 6,
+     "title": "Innodata 2025 annual report (employees)",
+     "source": "SEC EDGAR",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926048209/tm261509d4_ars.pdf",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 7,
+     "title": "Innodata revenue history and 2026 guidance",
+     "source": "EAA Partners",
+     "date": "Dec 14, 2026",
+     "url": "https://eaapartners.substack.com/p/innodata",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 8,
+     "title": "Innodata company profile (founded 1988)",
+     "source": "PitchBook (via search)",
+     "date": "",
+     "url": "https://pitchbook.com/profiles/company/41313-16",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 29,
+   "slug": "cogito-tech",
+   "proposed_path": "/platforms/cogito-tech",
+   "name": "Cogito Tech",
+   "page_title": "Cogito Tech",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Cogito Tech",
+    "subtitle": "Data annotation and curation, LLM evaluation and RLHF services for computer vision, NLP and generative AI.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "cogitotech.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Levittown, New York, US (directory)",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Rohan Agrawal, co-founder and CEO.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2011.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Recognition",
+     "value": "Named by the Financial Times among America's fastest-growing companies, with 400% growth in 18 months (2025).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Cogito Tech",
+    "sites": [
+     {
+      "label": "cogitotech.com/",
+      "url": "https://www.cogitotech.com/"
+     }
+    ],
+    "hq": "Levittown, NY, US",
+    "ceo": "Rohan Agrawal (co-founder)",
+    "founded": "2011",
+    "employees": "Not publicly disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Custom data curation and labeling for computer vision, NLP and generative AI, including RLHF, red-teaming and fine-tuning data.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Domain focus includes medical AI, autonomous vehicles, geospatial, insurance and content moderation.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Describes itself as specializing in \"human empowered automation\".",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Services model: managed delivery through sector-focused innovation hubs.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Cogito Tech: AI training data company",
+     "source": "Cogito Tech",
+     "date": "",
+     "url": "https://www.cogitotech.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Cogito's leadership",
+     "source": "Cogito Tech",
+     "date": "",
+     "url": "https://www.cogitotech.com/leadership-team/",
+     "link_check": "HTTP 202"
+    },
+    {
+     "n": 3,
+     "title": "Cogito Tech named among America's fastest-growing companies (founded 2011)",
+     "source": "GlobeNewswire",
+     "date": "Mar 6, 2025",
+     "url": "https://www.globenewswire.com/news-release/2025/03/06/3038581/0/en/Cogito-Tech-Named-Among-America-s-Fastest-Growing-Companies.html",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 30,
+   "slug": "fleet-ai",
+   "proposed_path": "/platforms/fleet-ai",
+   "name": "Fleet AI",
+   "page_title": "Fleet AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Fleet AI",
+    "subtitle": "Builds RL training environments ('gyms') and evaluations that replicate enterprise software for AI agents.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "fleetai.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "New York, NY, US (LinkedIn); also has a San Francisco office. Sacra lists San Francisco.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Nicolai (Nic) Ouporov, founder and CEO.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2024.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not officially disclosed. Headcount band 11–50 (RL List); about 40 employees (third-party profile).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$15M seed backed by Sequoia Capital, Menlo Ventures and SV Angel. A 2026 Series A was reported as in talks ($50M at about $750M, The Information, April 2026) or closed ($45M at $725M, anonymous account); not confirmed by Fleet.",
+     "refs": [
+      3,
+      5
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Sacra estimates $60M annualized revenue in April 2026, up from $1M in 2025 (not from Fleet).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Frontier model labs and large enterprises, starting with financial services and insurance firms (Sacra).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Fleet AI",
+    "sites": [
+     {
+      "label": "fleetai.com/",
+      "url": "https://www.fleetai.com/"
+     }
+    ],
+    "hq": "New York, NY, US (also San Francisco office)",
+    "ceo": "Nicolai Ouporov (founder)",
+    "founded": "2024",
+    "employees": "Not officially disclosed; band 11–50 (RL List)"
+   },
+   "strategy": [
+    {
+     "text": "Builds high-fidelity simulations of enterprise software such as Salesforce and Excel, and browser and desktop workflows, so agents can practice computer use.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Environments are deterministic and versioned, exposed through a Python SDK and platform API; humans supervise runs and flag failures.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Customers: frontier labs for post-training and evaluation, and enterprises for bespoke agent environments.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Research: publishes notes and benchmarks on agent behavior, such as OverstepBench.",
+     "refs": [
+      4
+     ]
+    },
+    {
+     "text": "Risk: funding and revenue figures are unconfirmed by the company.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Fleet",
+     "source": "Fleet AI",
+     "date": "",
+     "url": "https://www.fleetai.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Fleet AI vendor profile (HQ New York, founded 2024)",
+     "source": "RL List",
+     "date": "Oct 5, 2026",
+     "url": "https://www.rl-list.com/vendors/fleet-ai",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Fleet profile (HQ San Francisco)",
+     "source": "Sacra",
+     "date": "",
+     "url": "https://sacra.com/c/fleet/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Fleet AI notes: OverstepBench",
+     "source": "Fleet AI",
+     "date": "Nov 29, 2026",
+     "url": "https://fleet.ai/notes/overstepbench",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "Fleet AI's Big Bet: Before Agents Run the Office, Send Them to the Gym (reported $45M Series A at $725M valuation)",
+     "source": "Runtime Wire",
+     "date": "Jun 1, 2026",
+     "url": "https://runtimewire.com/article/fleet-raises-45m-series-a-725m",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 31,
+   "slug": "invisible",
+   "proposed_path": "/platforms/invisible",
+   "name": "Invisible Technologies",
+   "page_title": "Invisible Technologies",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Invisible Technologies",
+    "subtitle": "AI training data, RLHF and RL environments for frontier labs, plus enterprise AI software, with the Meridial expert platform.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "invisibletech.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "New York City, New York, US (offices in New York and San Francisco)",
+     "refs": [
+      2,
+      6
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Matthew (Matt) Fitzpatrick, appointed January 2025 (formerly led QuantumBlack Labs at McKinsey). Founder and chairman: Francis Pedraza.",
+     "refs": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2015, by Francis Pedraza. It began by combining remote workers with software automation for business tasks.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "About 350 employees (2025, per Wikipedia).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Expert network",
+     "value": "About 5,000 contract trainers in 2024 (Reuters, via Wikipedia). Experts work through Meridial, its AI training platform.",
+     "refs": [
+      2,
+      5
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$100M growth round led by Vanara Capital at a valuation of more than $2B (September 2025); $144M raised in total.",
+     "refs": [
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "$134M in 2024, more than double 2023 (The Information, via Wikipedia).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Known for RLHF work on OpenAI's ChatGPT from 2022. Enterprise customers named by the company include Microsoft, AWS, Cohere and others.",
+     "refs": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Agreed to acquire WeCP, a technical assessment platform, to strengthen expert validation in Meridial and its RL environments (March 10, 2026).",
+     "refs": [
+      5
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Invisible Technologies",
+    "sites": [
+     {
+      "label": "invisibletech.ai/",
+      "url": "https://invisibletech.ai/"
+     }
+    ],
+    "hq": "New York, NY, US (also a San Francisco office)",
+    "ceo": "Matthew Fitzpatrick",
+    "founded": "2015",
+    "employees": "About 350 employees (2025, per Wikipedia); about 5,000 contract trainers (2024, Reuters via Wikipedia)"
+   },
+   "strategy": [
+    {
+     "text": "Provides AI training data services and enterprise software. It became known after 2022 for human-feedback data used to train ChatGPT, then expanded to enterprise clients.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Platform suite: Neuron (data platform), Atomic (process builder), Meridial (expert marketplace), Synapse (evaluations) and Axon (agentic layer), as listed on the company homepage.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Expert validation: the WeCP acquisition adds a library of more than 18,000 technical assessments to Meridial.",
+     "refs": [
+      5
+     ]
+    },
+    {
+     "text": "Enterprise focus: the 2025 raise was pitched around making AI work in the enterprise, serving industries such as banking, insurance, healthcare and the public sector.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Leadership: CEO Matthew Fitzpatrick joined in January 2025 from McKinsey, and founder Francis Pedraza became chairman.",
+     "refs": [
+      4,
+      2
+     ]
+    },
+    {
+     "text": "Risk: revenue depends partly on frontier-lab training budgets, and the company is balancing lab work with enterprise software.",
+     "refs": [
+      2,
+      1
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Invisible Technologies raises $100 million",
+     "source": "Invisible Technologies",
+     "date": "Sep 16, 2025",
+     "url": "https://invisibletech.ai/fundraise",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Invisible Technologies",
+     "source": "Wikipedia",
+     "date": "",
+     "url": "https://en.wikipedia.org/wiki/Invisible_Technologies",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Invisible Technologies Raises $100 Million to Power the Next Generation of AI Infrastructure for the Enterprise",
+     "source": "Business Wire",
+     "date": "Sep 16, 2025",
+     "url": "https://www.businesswire.com/news/home/20250916425748/en/Invisible-Technologies-Raises-%24100-Million-to-Power-the-Next-Generation-of-AI-Infrastructure-for-the-Enterprise",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 4,
+     "title": "Invisible Technologies Appoints McKinsey AI Leader as Chief Executive Officer",
+     "source": "Business Wire",
+     "date": "Jan 21, 2025",
+     "url": "https://www.businesswire.com/news/home/20250121103218/en/Invisible-Technologies-Appoints-McKinsey-AI-Leader-as-Chief-Executive-Officer",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 5,
+     "title": "Invisible Technologies agrees to acquire WeCP",
+     "source": "Invisible Technologies",
+     "date": "Mar 10, 2026",
+     "url": "https://invisibletech.ai/blog/invisible-acquires-wecp",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "Invisible offices (New York City and San Francisco)",
+     "source": "Invisible Technologies",
+     "date": "",
+     "url": "https://invisibletech.ai/join-us",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 32,
+   "slug": "shaip",
+   "proposed_path": "/platforms/shaip",
+   "name": "Shaip (part of Ubiquity)",
+   "page_title": "Shaip (part of Ubiquity)",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Shaip",
+    "subtitle": "AI training data collection, annotation, licensing, RLHF and model evaluation. Part of Ubiquity Global Services since February 2026.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "shaip.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "New York, New York, US (Ubiquity global headquarters, per directory).",
+     "refs": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "label": "Leadership",
+     "value": "Co-founder and CEO Vatsal Ghiya did not join Ubiquity. Co-founder and Chief Revenue Officer Hardik Parikh leads Shaip's vision, strategy and growth. Ubiquity CEO: Matt Nyren.",
+     "refs": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "Operational since 2019 (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "150+ Shaip team members; 10,000+ in-house experts (company). Ubiquity has 10,000+ staff.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Ownership",
+     "value": "Acquired by Ubiquity Global Services (announced February 12, 2026); operates as a specialized AI data platform within Ubiquity.",
+     "refs": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "100+ customers worldwide (company), including AI labs and global tech companies.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Acquisition by Ubiquity (February 2026).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Shaip (part of Ubiquity)",
+    "sites": [
+     {
+      "label": "shaip.com/",
+      "url": "https://www.shaip.com/"
+     }
+    ],
+    "hq": "New York, NY, US",
+    "ceo": "No CEO named after acquisition; Hardik Parikh (co-founder, CRO) leads strategy",
+    "founded": "2019",
+    "employees": "150+ team members; 10,000+ in-house experts (company claims)"
+   },
+   "strategy": [
+    {
+     "text": "End-to-end AI data services: sourcing, creating, licensing, annotating and evaluating training data across text, audio, image and video.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Strength in regulated domains such as healthcare AI and conversational AI, with multilingual data.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "text": "Differentiator: in-house experts rather than a rented crowd, and the patented ShaipCloud platform.",
+     "refs": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Acquisition gives Shaip Ubiquity's enterprise relationships and delivery scale.",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About Shaip (operational since 2019; part of Ubiquity, New York)",
+     "source": "Shaip",
+     "date": "",
+     "url": "https://www.shaip.com/about/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Shaip FAQ: joining Ubiquity and leadership",
+     "source": "Shaip",
+     "date": "",
+     "url": "https://www.shaip.com/faq/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Ubiquity to acquire Shaip AI",
+     "source": "Shaip press coverage",
+     "date": "Feb 12, 2026",
+     "url": "https://www.shaip.com/press-coverage/ubiquity-acquires-shaip-ai/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 4,
+     "title": "Shaip contact (Ubiquity global headquarters, New York)",
+     "source": "Shaip",
+     "date": "",
+     "url": "https://www.shaip.com/contact-us/",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 33,
+   "slug": "alegion",
+   "proposed_path": "/platforms/alegion",
+   "name": "Alegion",
+   "page_title": "Alegion",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Alegion",
+    "subtitle": "Managed data collection and annotation with a global workforce; now a division of SanctifAI Inc.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "alegion.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Austin, Texas, US (7415 Southwest Pkwy)",
+     "refs": [
+      2,
+      4
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Not confirmed for 2026. Founder and CEO Nathaniel Gates (2019); CEO David Mather was named in a 2023 company newsletter. A third-party profile says Gates returned after the SanctifAI integration.",
+     "refs": [
+      3,
+      5
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2012, by Nathaniel Gates.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed. 75-person team in 2019.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Ownership",
+     "value": "Alegion describes itself as \"a division of SanctifAI Inc.\"",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "$12M Series A from RHS Investments (August 2019).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Operates under the SanctifAI brand family; Alegion announced in 2024 that it was becoming SanctifAI.",
+     "refs": [
+      2,
+      6
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Alegion",
+    "sites": [
+     {
+      "label": "alegion.com/",
+      "url": "https://alegion.com/"
+     }
+    ],
+    "hq": "Austin, TX, US",
+    "ceo": "Not confirmed",
+    "founded": "2012",
+    "employees": "Not publicly disclosed; 75-person team (2019)"
+   },
+   "strategy": [
+    {
+     "text": "End-to-end managed service that turns unstructured data into model-ready training data using data experts, AI-powered annotation platforms and a global workforce.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Impact sourcing: works with global impact sourcing partners and runs community work and training centers in Uganda and Egypt.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Industries include healthcare, insurance, manufacturing, retail, security, software and sports.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Shift: part of SanctifAI, which positions itself around human intelligence in agentic AI workflows.",
+     "refs": [
+      2,
+      6
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "Alegion: data annotation and collection services",
+     "source": "Alegion",
+     "date": "",
+     "url": "https://alegion.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "About Alegion (a division of SanctifAI Inc., Austin HQ)",
+     "source": "Alegion",
+     "date": "",
+     "url": "https://alegion.com/about-us/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Alegion raises $12 million for data annotation (Austin, founded 2012)",
+     "source": "VentureBeat",
+     "date": "Aug 14, 2019",
+     "url": "https://venturebeat.com/ai/alegion-raises-12-million-for-data-annotation/",
+     "link_check": "HTTP 429 to automated check (site blocks automated checks; not confirmed)"
+    },
+    {
+     "n": 4,
+     "title": "Alegion privacy policy (Austin, TX address)",
+     "source": "Alegion",
+     "date": "",
+     "url": "https://alegion.com/privacy-policy/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 5,
+     "title": "7wData profile of Alegion (leadership and SanctifAI)",
+     "source": "7wData",
+     "date": "Jun 12, 2026",
+     "url": "https://7wdata.be/company/alegion/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 6,
+     "title": "SanctifAI: Alegion's new AI platform (LinkedIn post)",
+     "source": "LinkedIn",
+     "date": "Jul 2024",
+     "url": "https://www.linkedin.com/posts/nathaniel-gates_sanctifai-source-connect-and-prove-human-activity-7223726015540334594-Llxd",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 34,
+   "slug": "taskus",
+   "proposed_path": "/platforms/taskus",
+   "name": "TaskUs",
+   "page_title": "TaskUs",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "TaskUs",
+    "subtitle": "Outsourcing company whose AI Services line covers data feedback, evaluations, AI safety and alignment for autonomous vehicles, robots and frontier AI models.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "taskus.com/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "New Braunfels, Texas, US",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Bryce Maddock, co-founder, CEO and chairman.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2008.",
+     "refs": []
+    },
+    {
+     "label": "Employees",
+     "value": "Approximately 64,700 teammates at the end of Q3 2026 (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Public company (NASDAQ: TASK).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "Q3 2026 service revenue $314.7M, up 5.4%. AI Services revenue rose 27.7% to $75.0M and passed $250M in trailing twelve-month revenue.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Customers",
+     "value": "Supports developers of autonomous vehicles, robots and frontier AI models (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "AI Services became a leading growth line while its largest client pulled back; full-year revenue outlook raised.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "TaskUs",
+    "sites": [
+     {
+      "label": "taskus.com/",
+      "url": "https://www.taskus.com/"
+     }
+    ],
+    "hq": "New Braunfels, TX, US",
+    "ceo": "Bryce Maddock (co-founder)",
+    "founded": "2008",
+    "employees": "About 64,700 teammates (end of Q3 2026, company)"
+   },
+   "strategy": [
+    {
+     "text": "AI Services: data feedback and evaluations, AI safety and alignment, autonomous vehicles and robotics, and agentic AI services.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Broader business: digital customer experience and trust and safety alongside AI services.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Growth: AI Services grew more than 25% year over year for eight consecutive quarters through Q3 2026.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Risk: customer concentration; excluding its largest client, revenue grew nearly 20% in Q3 2026.",
+     "refs": [
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "TaskUs: BPO and digital transformation services",
+     "source": "TaskUs",
+     "date": "",
+     "url": "https://www.taskus.com/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "TaskUs announces fiscal third quarter 2026 results",
+     "source": "TaskUs press release",
+     "date": "Nov 4, 2026",
+     "url": "https://www.taskus.com/press-release/taskus-announces-fiscal-third-quarter-2026-results/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "TaskUs, Inc. SEC filing (New Braunfels, TX)",
+     "source": "SEC EDGAR",
+     "date": "",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829864",
+     "link_check": "HTTP 403 to automated check (site blocks automated checks; not confirmed)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 35,
+   "slug": "defined-ai",
+   "proposed_path": "/platforms/defined-ai",
+   "name": "Defined.ai",
+   "page_title": "Defined.ai",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "Defined.ai",
+    "subtitle": "Marketplace and services for AI training data, including speech, text and image datasets, with a focus on ethical and licensed data.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "defined.ai/",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Seattle, Washington, US",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "CEO",
+     "value": "Daniela Braga, founder and CEO.",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2015, in Seattle, as DefinedCrowd.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Not publicly disclosed.",
+     "refs": []
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Raised over $85M in funding (company, January 2026). Valuation not publicly disclosed.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Revenue",
+     "value": "65% year-over-year revenue growth and 143% net revenue retention in 2025 (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "label": "Notable 2026 changes",
+     "value": "Issued a scam alert about unauthorized use of its name (March 2026).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "Defined.ai",
+    "sites": [
+     {
+      "label": "defined.ai/",
+      "url": "https://defined.ai/"
+     }
+    ],
+    "hq": "Seattle, WA, US",
+    "ceo": "Daniela Braga (founder)",
+    "founded": "2015",
+    "employees": "Not publicly disclosed"
+   },
+   "strategy": [
+    {
+     "text": "Combines a data marketplace with custom collection, annotation and evaluation services.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: ethical, compliant and licensed data as an alternative to scraped data.",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Marketplace growth: 1,200% increase in partner data on its marketplace in 2025 (company).",
+     "refs": [
+      2
+     ]
+    },
+    {
+     "text": "Risk: brand impersonation scams targeting contributors (company notice).",
+     "refs": [
+      3
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About Defined.ai (founded in Seattle, 2015)",
+     "source": "Defined.ai",
+     "date": "",
+     "url": "https://defined.ai/about-us",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "Defined.ai reports 65% revenue growth",
+     "source": "Newswire",
+     "date": "Jan 27, 2026",
+     "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/defined.ai-reports-65-revenue-growth-as-global-demand-for-ai-training-d-1130181",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "Important notice: scam alert",
+     "source": "Defined.ai blog",
+     "date": "Mar 2026",
+     "url": "https://defined.ai/blog/important-notice-scam-alert-march-2026",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  },
+  {
+   "directory_number": 36,
+   "slug": "opentrain",
+   "proposed_path": "/platforms/opentrain",
+   "name": "OpenTrain AI",
+   "page_title": "OpenTrain AI",
+   "status_flag": null,
+   "header": {
+    "eyebrow": "All platforms - US",
+    "h1": "OpenTrain AI",
+    "subtitle": "Talent marketplace connecting AI companies with AI trainers and data labelers, with published pricing and pre-vetted shortlists.",
+    "meta": "Platform report · Researched December 22, 2026"
+   },
+   "tabs": [
+    "Profile",
+    "At a glance",
+    "Strategy",
+    "References"
+   ],
+   "profile": [
+    {
+     "label": "Website",
+     "value": "opentrain.ai/ (trade name of WMD Global, LLC)",
+     "refs": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "Headquarters",
+     "value": "Seattle, Washington, US (LinkedIn, per directory)",
+     "refs": []
+    },
+    {
+     "label": "CEO",
+     "value": "Weston Dotson, founder and CEO.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Founded",
+     "value": "2022.",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Employees",
+     "value": "Small team (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Talent pool",
+     "value": "Companies can browse and hire from 980,000+ people (company).",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "label": "Funding / valuation",
+     "value": "Described as unfunded by Tracxn (via search).",
+     "refs": [
+      3
+     ]
+    },
+    {
+     "label": "Pricing",
+     "value": "Self-service: 10% of what you pay talent plus $9.95 per new contract. Managed service: 20% of what you pay talent.",
+     "refs": [
+      1
+     ]
+    }
+   ],
+   "at_a_glance": {
+    "platform": "OpenTrain AI",
+    "sites": [
+     {
+      "label": "opentrain.ai/",
+      "url": "https://www.opentrain.ai/"
+     }
+    ],
+    "hq": "Seattle, WA, US",
+    "ceo": "Weston Dotson (founder)",
+    "founded": "2022",
+    "employees": "Small team (company); 980,000+ people to hire from (company claim)"
+   },
+   "strategy": [
+    {
+     "text": "Marketplace model: AI companies post jobs, get curated shortlists and hire trainers directly, working inside existing annotation tools.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Differentiator: transparency, with published pricing and pre-vetted shortlists, in an industry the company describes as opaque.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Managed service with a dedicated program lead, proctored testing and ongoing QA.",
+     "refs": [
+      1
+     ]
+    },
+    {
+     "text": "Also offers a vendor marketplace and tools such as job feeds and an API.",
+     "refs": [
+      1,
+      2
+     ]
+    }
+   ],
+   "references": [
+    {
+     "n": 1,
+     "title": "About OpenTrain AI",
+     "source": "OpenTrain AI",
+     "date": "",
+     "url": "https://www.opentrain.ai/about/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 2,
+     "title": "OpenTrain AI terms (trade name of WMD Global, LLC)",
+     "source": "OpenTrain AI",
+     "date": "",
+     "url": "https://www.opentrain.ai/terms-of-service/",
+     "link_check": "Loads (200)"
+    },
+    {
+     "n": 3,
+     "title": "OpenTrain AI company profile (unfunded, Seattle, founded 2022)",
+     "source": "Tracxn",
+     "date": "",
+     "url": "https://tracxn.com/d/companies/opentrain-ai/__VCKcvubXg9CffbLlSRjFikwt-uaBuGBddUsYMsRQ7G8",
+     "link_check": "Loads (200)"
+    }
+   ],
+   "footer": "Researched December 22, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 22, 2026."
+  }
+ ]
+}

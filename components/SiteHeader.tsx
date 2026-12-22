@@ -15,6 +15,7 @@ export function SiteHeader({ eyebrow, title, subtitle, meta }: SiteHeaderProps) 
         </div>
         <p className="header-subtitle">{subtitle}</p>
         {meta ? <p className="header-meta">{meta}</p> : null}
+        <p className="header-updated">Last updated December 22, 2026</p>
       </div>
     </header>
   );

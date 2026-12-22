@@ -850,11 +850,11 @@ export const comparisonContent = {
     },
     {
       "number": "21",
-      "title": "About Surge AI",
+      "title": "About Surge AI (Workforce page)",
       "source": "Surge AI",
       "date": "",
-      "href": "https://www.surgehq.ai/about",
-      "label": "https://www.surgehq.ai/about"
+      "href": "https://surgehq.ai/workforce",
+      "label": "https://surgehq.ai/workforce"
     },
     {
       "number": "22",

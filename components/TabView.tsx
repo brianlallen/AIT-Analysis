@@ -66,6 +66,10 @@ export function TabView({ current, header, tabs, label, mainClassName }: TabView
   }, [ids]);
 
   useEffect(() => {
+    document.querySelector<HTMLElement>(".site-nav-sub a[aria-current='page']")?.scrollIntoView({ block: "nearest" });
+  }, [current]);
+
+  useEffect(() => {
     if (scrollMode.current !== "panel") return;
     scrollMode.current = null;
     requestAnimationFrame(() => scrollActivePanel());

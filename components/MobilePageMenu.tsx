@@ -36,6 +36,11 @@ export function MobilePageMenu({ current }: MobilePageMenuProps) {
     };
   }, [open]);
 
+  useEffect(() => {
+    if (!open) return;
+    rootRef.current?.querySelector<HTMLElement>("[aria-current='page']")?.scrollIntoView({ block: "nearest" });
+  }, [open]);
+
   return (
     <div className="mobile-page-menu" ref={rootRef}>
       <button

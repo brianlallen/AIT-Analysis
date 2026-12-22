@@ -1,4 +1,4 @@
-import { PLATFORM_REPORTS, type PlatformId } from "@/lib/platformReports";
+import { PLATFORM_ORDER, platformHref, type PlatformId } from "@/lib/platformCatalog";
 
 export type SiteNavId = "directory" | "comparison" | PlatformId;
 
@@ -20,10 +20,10 @@ export const SITE_NAV: SiteNavItem[] = [
     id: "directory",
     label: "All platforms - US",
     href: "/",
-    children: PLATFORM_REPORTS.map((platform) => ({
+    children: PLATFORM_ORDER.map((platform) => ({
       id: platform.id,
       label: platform.label,
-      href: platform.href,
+      href: platformHref(platform.id),
     })),
   },
   {
@@ -43,5 +43,5 @@ export function siteNavLabel(current: SiteNavId) {
 }
 
 export function isDirectorySection(current: SiteNavId) {
-  return current === "directory" || PLATFORM_REPORTS.some((platform) => platform.id === current);
+  return current === "directory" || PLATFORM_ORDER.some((platform) => platform.id === current);
 }

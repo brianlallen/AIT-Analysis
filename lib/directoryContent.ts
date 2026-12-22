@@ -241,6 +241,11 @@ export const directoryContent = {
       "meta": "Surge AI"
     },
     {
+      "href": "https://www.ycombinator.com/companies/datasaur",
+      "title": "Datasaur company profile (San Francisco, YC W20, founder and CEO Ivan Lee)",
+      "meta": "Y Combinator"
+    },
+    {
       "href": "https://www.turing.com/company",
       "title": "About Turing (headquartered in San Francisco)",
       "meta": "Turing"
@@ -541,8 +546,8 @@ export const directoryContent = {
       "meta": "Dataloop"
     },
     {
-      "href": "https://www.cloudfactory.com/news/growth-equity",
-      "title": "CloudFactory newsroom (headquartered in the United Kingdom)",
+      "href": "https://www.cloudfactory.com/hubfs/press-files/cloudfactory-raises-65-million-to-prep-and-process-data-sets.pdf",
+      "title": "CloudFactory raises $65 million (headquartered in Reading, UK)",
       "meta": "CloudFactory"
     },
     {

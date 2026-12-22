@@ -3,11 +3,11 @@ import { notFound } from "next/navigation";
 import { BulletList } from "@/components/BulletList";
 import { ComparisonProfile } from "@/components/ComparisonProfile";
 import { DataTable } from "@/components/DataTable";
+import { PlatformPager } from "@/components/PlatformPager";
 import { Section } from "@/components/Section";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteLinks } from "@/components/SiteLinks";
 import { TabView } from "@/components/TabView";
-import { comparisonContent } from "@/lib/comparisonContent";
 import { getPlatformReport, isPlatformId, PLATFORM_REPORTS } from "@/lib/platformReports";
 
 type PlatformPageProps = {
@@ -31,6 +31,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
   if (!data) notFound();
 
   const { report, profile, glance, strategic, references } = data;
+  const pager = <PlatformPager id={report.id} />;
 
   return (
     <TabView
@@ -40,8 +41,8 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
         <SiteHeader
           eyebrow="All platforms - US"
           title={report.label}
-          subtitle={profile.strategy[0]}
-          meta="Platform report · Researched December 21, 2026"
+          subtitle={report.subtitle}
+          meta={report.meta}
         />
       }
       label={`${report.label} sections`}
@@ -49,26 +50,34 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
         {
           id: "profile",
           label: "Profile",
-          content: <ComparisonProfile profile={profile} heading={report.label} />,
+          content: (
+            <>
+              <ComparisonProfile profile={profile} heading={report.label} />
+              {pager}
+            </>
+          ),
         },
         {
           id: "glance",
           label: "At a glance",
           content: (
-            <Section className="glancewrap" headingId="glance" title="At a glance">
-              <DataTable
-                className="glance"
-                headers={["Platform", "Official site(s)", "Headquarters", "CEO", "Founded", "Employees / network"]}
-                rows={[[
-                  glance.platform,
-                  <SiteLinks key={glance.platform} sites={glance.sites} newTab={false} />,
-                  glance.headquarters,
-                  glance.ceo,
-                  glance.founded,
-                  glance.employees,
-                ]]}
-              />
-            </Section>
+            <>
+              <Section className="glancewrap" headingId="glance" title="At a glance">
+                <DataTable
+                  className="glance"
+                  headers={["Platform", "Official site(s)", "Headquarters", "CEO", "Founded", "Employees / network"]}
+                  rows={[[
+                    glance.platform,
+                    <SiteLinks key={glance.platform} sites={glance.sites} newTab={false} />,
+                    glance.headquarters,
+                    glance.ceo,
+                    glance.founded,
+                    glance.employees,
+                  ]]}
+                />
+              </Section>
+              {pager}
+            </>
           ),
         },
         {
@@ -79,19 +88,22 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
               <Section className="platform" headingId="strategy" title="Strategy">
                 <BulletList items={profile.strategy} />
               </Section>
-              <Section className="platform" headingId="strategic" title="Strategic comparison">
-                <DataTable
-                  className="strat"
-                  headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
-                  rows={[[
-                    strategic.platform,
-                    strategic.sourcing,
-                    strategic.differentiator,
-                    strategic.valuation,
-                    strategic.shift,
-                  ]]}
-                />
-              </Section>
+              {strategic ? (
+                <Section className="platform" headingId="strategic" title="Strategic comparison">
+                  <DataTable
+                    className="strat"
+                    headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
+                    rows={[[
+                      strategic.platform,
+                      strategic.sourcing,
+                      strategic.differentiator,
+                      strategic.valuation,
+                      strategic.shift,
+                    ]]}
+                  />
+                </Section>
+              ) : null}
+              {pager}
             </>
           ),
         },
@@ -114,7 +126,8 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
                   </a>,
                 ])}
               />
-              <p className="footer-note">{comparisonContent.footer}</p>
+              <p className="footer-note">{report.footer}</p>
+              {pager}
               <p className="backlink">
                 <a href="/comparison">← Back to the Strategic comparison</a>
               </p>
