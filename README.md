@@ -19,3 +19,5 @@ Open [http://localhost:3000](http://localhost:3000) for the directory and [http:
 npm run build
 npm start
 ```
+
+Vercel uses `vercel.json` so this branch deploys as a Next.js app. The project was originally created for the static HTML files.
