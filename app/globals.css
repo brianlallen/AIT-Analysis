@@ -52,10 +52,9 @@ body {
   align-self: start;
   height: 100vh;
   padding: 28px 16px;
-  background:
-    radial-gradient(circle at top left, rgba(96, 165, 250, 0.22), transparent 42%),
-    linear-gradient(180deg, #14213d 0%, #1e3a5f 100%);
-  color: var(--header-text);
+  background: var(--bg);
+  color: var(--text);
+  border-right: 1px solid var(--border);
 }
 .site-main {
   min-width: 0;
@@ -119,17 +118,25 @@ a:hover { text-decoration: underline; }
   gap: 6px;
 }
 .site-nav a {
-  color: #e8eefc;
+  color: var(--muted);
   font-size: 14px;
   padding: 10px 12px;
-  border-radius: 12px;
+  border-radius: 10px;
   white-space: normal;
 }
-.site-nav a:hover { text-decoration: none; background: rgba(255,255,255,0.1); }
+.site-nav a:hover {
+  text-decoration: none;
+  background: var(--hover);
+  color: var(--text);
+}
 .site-nav a[aria-current="page"] {
-  background: #fff;
-  color: #14213d;
+  background: var(--accent-soft);
+  color: var(--accent);
   font-weight: 650;
+}
+.site-nav a[aria-current="page"]:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
 }
 
 .tab-shell { margin-top: -18px; }
@@ -356,6 +363,8 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
     position: static;
     height: auto;
     padding: 10px 14px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
   }
   .site-nav {
     flex-direction: row;
