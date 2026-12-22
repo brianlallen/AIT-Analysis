@@ -32,7 +32,7 @@ export function SiteNav({ current }: SiteNavProps) {
                 aria-current={parentCurrent ? "page" : undefined}
                 className={!parentCurrent && groupActive ? "is-parent" : undefined}
                 onClick={(e) => {
-                  if (children.length > 0) {
+                  if (children.length > 0 && parentCurrent) {
                     e.preventDefault();
                     toggle();
                   }
