@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { SiteLinks } from "@/components/SiteLinks";
 import { directoryData, type Platform } from "@/lib/platforms";
 
 type Scope = "all" | "ca" | "other";
@@ -204,14 +205,7 @@ export function DirectoryTable() {
                 <td>{index + 1}</td>
                 <td>{platform.name}</td>
                 <td>
-                  {platform.sites.map((site, siteIndex) => (
-                    <span key={site[1]}>
-                      {siteIndex > 0 ? " · " : null}
-                      <a href={site[1]} target="_blank" rel="noopener">
-                        {site[0]}
-                      </a>
-                    </span>
-                  ))}
+                  <SiteLinks sites={platform.sites} />
                 </td>
                 <td>
                   {platform.city}, {platform.state}

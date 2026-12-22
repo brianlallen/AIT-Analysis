@@ -1,97 +1,103 @@
 import type { Metadata } from "next";
+import { BulletList } from "@/components/BulletList";
+import { ComparisonProfile } from "@/components/ComparisonProfile";
+import { DataTable } from "@/components/DataTable";
+import { Section } from "@/components/Section";
+import { SiteLinks } from "@/components/SiteLinks";
+import { SiteNav } from "@/components/SiteNav";
+import { Toc } from "@/components/Toc";
+import { comparisonContent } from "@/lib/comparisonContent";
 
 export const metadata: Metadata = {
-  title: "AI training data platforms comparison",
+  title: comparisonContent.title,
 };
 
 export default function Page() {
   return (
-    <>
-      <main className="cmp">
-      <nav className="site-nav" aria-label="Site pages"><a href="/">US platforms directory</a><a href="/comparison" aria-current="page">Five-platform comparison</a></nav>
-      <h1>AI training data platforms<br /><span className="names">Handshake, Mercor, AfterQuery, Scale AI, Surge AI</span></h1>
-      <p className="subtitle">Company profiles for five platforms that supply human expert data, evaluations and reinforcement-learning environments to AI labs.</p>
-      <p className="meta">Comparison report · Researched December 21, 2026</p>
+    <main className="cmp">
+      <SiteNav current="comparison" />
+      <h1>
+        {comparisonContent.heading}
+        <br />
+        <span className="names">{comparisonContent.names}</span>
+      </h1>
+      <p className="subtitle">{comparisonContent.subtitle}</p>
+      <p className="meta">{comparisonContent.meta}</p>
 
       <h2 id="overview">Overview</h2>
-      <p>All five companies sell expert human judgment to frontier AI labs: supervised fine-tuning (SFT) data, reinforcement learning from human feedback (RLHF), evaluations, and increasingly reinforcement-learning (RL) environments for agents. They differ in where their experts come from. Handshake draws on its university career network, Mercor runs a large contractor marketplace screened by AI interviews, AfterQuery positions itself as a research lab with in-house validation tooling, Scale AI runs the Outlier and Remotasks contributor platforms, and Surge AI recruits through its DataAnnotation subsidiary and has stayed bootstrapped.</p>
-      <p>One leadership change stands out in 2026: Scale AI replaced interim CEO Jason Droege with Francis deSouza, former Google Cloud COO, effective August 10, 2026.</p>
+      {comparisonContent.overview.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
       <h3>Contents</h3>
-      <nav className="toc" aria-label="Contents"><ol><li><a href="#glance">At a glance</a></li><li><a href="#handshake">Handshake (Handshake AI)</a></li><li><a href="#mercor">Mercor</a></li><li><a href="#afterquery">AfterQuery</a></li><li><a href="#scale">Scale AI (Outlier, Remotasks)</a></li><li><a href="#surge">Surge AI (DataAnnotation)</a></li><li><a href="#strategic">Strategic comparison</a></li><li><a href="#changes">Key changes in 2026</a></li><li><a href="#caveats">Caveats</a></li><li><a href="#refs">References</a></li></ol></nav>
+      <Toc items={comparisonContent.toc} />
 
-      <section className="glancewrap"><h2 id="glance">At a glance</h2>
-      <div className="tablewrap"><table className="glance"><thead><tr><th>Platform</th><th>Official site(s)</th><th>Headquarters</th><th>CEO</th><th>Founded</th><th>Employees / network</th></tr></thead><tbody><tr><td>Handshake (Handshake AI)</td><td><a href="https://joinhandshake.com/">joinhandshake.com/</a> · <a href="https://joinhandshake.com/ai/">joinhandshake.com/ai/</a></td><td>San Francisco, CA, US</td><td>Garrett Lord (co-founder)</td><td>2014 (Handshake AI division launched 2025)</td><td>Self-reported band 501–1,000 (LinkedIn); AI expert network 20M+ members (company claim)</td></tr><tr><td>Mercor</td><td><a href="https://www.mercor.com/">mercor.com/</a></td><td>San Francisco, CA, US (offices in New York and London)</td><td>Brendan Foody (co-founder)</td><td>2023</td><td>About 400 employees (2026, per 60 Minutes via Wikipedia); expert network 5M+ (company claim)</td></tr><tr><td>AfterQuery</td><td><a href="https://www.afterquery.com/">afterquery.com/</a></td><td>San Francisco, CA, US</td><td>Spencer Mateega (co-founder)</td><td>February 2025 (YC W25)</td><td>About 90 full-time staff by Sept 2026 (recruiting vendor case study); expert network nearly 100,000 (company claim)</td></tr><tr><td>Scale AI (Outlier, Remotasks)</td><td><a href="https://scale.com/">scale.com/</a> · <a href="https://outlier.ai/">outlier.ai/</a> · <a href="https://www.remotasks.com/">remotasks.com/</a></td><td>San Francisco, CA, US</td><td>Francis deSouza (since Aug 10, 2026)</td><td>2016</td><td>About 1,300 full-time employees (May 2026, company spokesperson to Forbes, as cited by RevenueMemo)</td></tr><tr><td>Surge AI (DataAnnotation)</td><td><a href="https://www.surgehq.ai/">surgehq.ai/</a> · <a href="https://www.dataannotation.tech/">dataannotation.tech/</a></td><td>San Francisco, CA, US</td><td>Edwin Chen (founder)</td><td>2020</td><td>Not officially disclosed; third-party estimates 250–485 staff (2026); 1M+ contracted labelers (Reuters, 2025)</td></tr></tbody></table></div>
+      <Section className="glancewrap" headingId="glance" title="At a glance">
+        <DataTable
+          className="glance"
+          headers={["Platform", "Official site(s)", "Headquarters", "CEO", "Founded", "Employees / network"]}
+          rows={comparisonContent.glance.map((row) => [
+            row.platform,
+            <SiteLinks key={row.platform} sites={row.sites} newTab={false} />,
+            row.headquarters,
+            row.ceo,
+            row.founded,
+            row.employees,
+          ])}
+        />
+      </Section>
 
-      </section>
-      <section className="platform card"><h2 id="handshake">1. Handshake (Handshake AI)</h2>
-      <div className="tablewrap"><table className="props"><tbody><tr><th>Websites</th><td><a href="https://joinhandshake.com/">joinhandshake.com/</a> · <a href="https://joinhandshake.com/ai/">joinhandshake.com/ai</a> (Handshake AI for experts) · <a href="https://joinhandshake.com/ai/labs">joinhandshake.com/ai/labs</a> (for AI labs)</td></tr><tr><th>Headquarters</th><td>San Francisco, California, US (225 Bush St, per LinkedIn)</td></tr><tr><th>CEO</th><td>Garrett Lord, co-founder</td></tr><tr><th>Founded</th><td>2014, by Garrett Lord, Ben Christensen and Scott Ringwelski (Michigan Tech students). Handshake AI launched in 2025.</td></tr><tr><th>Employees</th><td>LinkedIn lists the company-size band 501–1,000. Handshake reported a US staff of about 650 before a layoff of about 100 (15%) during its AI 'refounding' (Upstarts Media). No official current figure.</td></tr><tr><th>Expert network</th><td>20M+ students, experts and professionals, including 3M+ graduate degree holders and 500k+ PhDs (company claims)</td></tr><tr><th>Funding / valuation</th><td>Last reported valuation about $3.3B–$3.5B at the January 2022 Series F; about $435M raised in total (Sacra, Wikipedia)</td></tr></tbody></table></div>
-      <h3>Strategy</h3>
-      <ul><li>Handshake AI recruits graduate students, academics and professionals from Handshake's existing university network to write, grade and verify AI training material in fields such as medicine, finance, science and law.</li><li>Differentiator: experts are sourced through university partnerships, so credentials are verified rather than self-reported. Handshake says it manages sourcing, training and quality in-house on its own annotation platform. Experts join through the MOVE (Model Validation Expert) Fellowship.</li><li>Pivot: in 2025–2026 CEO Garrett Lord 'refounded' the company around AI data, cutting about 15% of staff, mostly in the recruiting business.</li><li>Scale: Lord said the AI business passed $1B in gross annualized revenue within about 15–16 months and works with about eight AI labs (TIME100 AI, August 2026; Dealroom summary of a July 2026 interview).</li><li>Acquisitions: Cleanlab, a data-quality startup (January 2026), and Uplimit, a corporate learning company (June 2026).</li><li>Publishes its own benchmarks, such as ATLAS-Mechanical Engineering and VIALS (accepted to ICLR 2027).</li></ul></section>
-      <section className="platform card"><h2 id="mercor">2. Mercor</h2>
-      <div className="tablewrap"><table className="props"><tbody><tr><th>Website</th><td><a href="https://www.mercor.com/">mercor.com/</a></td></tr><tr><th>Headquarters</th><td>San Francisco, California, US (181 Fremont); opened offices in New York and London in 2026</td></tr><tr><th>CEO</th><td>Brendan Foody, co-founder. Co-founders: Adarsh Hiremath (CTO) and Surya Midha (chairman). President: Sundeep Jain.</td></tr><tr><th>Founded</th><td>2023, by three high school friends. It began as an AI hiring marketplace for freelance programmers and shifted to AI training data.</td></tr><tr><th>Employees</th><td>About 400 employees in 2026 (60 Minutes, October 2026, as cited by Wikipedia)</td></tr><tr><th>Expert network</th><td>More than 5 million experts (company, November 2026); 30,000 contractors managed as of October 2025 (company, via CNBC)</td></tr><tr><th>Funding / valuation</th><td>$750M Series D at a $20B valuation (November 10, 2026), with NVIDIA, Benchmark, General Catalyst and others. Earlier: $350M Series C at $10B (October 2025).</td></tr></tbody></table></div>
-      <h3>Strategy</h3>
-      <ul><li>Matches engineers, lawyers, doctors, bankers, journalists and other experts with AI labs as contractors. Screening relies heavily on an AI interviewer.</li><li>Customers include OpenAI and Anthropic. In December 2026 Forbes reported that Google, one of Mercor's largest customers, had suspended work with it.</li><li>Expansion into enterprises: the Series D pitch is to sell the evals and post-training infrastructure built for labs to big tech, open-model developers and the Fortune 500.</li><li>Research: publishes the APEX benchmark family (APEX-Agents, APEX-Agents Pro) and the Mercor Safety Index.</li><li>Acquired Deeptune, which builds simulated enterprise applications where agents practice workflows (July 2026).</li><li>Risks: a March 2026 supply-chain attack via the LiteLLM package reportedly exposed contractor and internal data and led to class actions; Scale AI sued Mercor over alleged trade-secret theft in 2025 and the case settled in January 2026.</li></ul></section>
-      <section className="platform card"><h2 id="afterquery">3. AfterQuery</h2>
-      <div className="tablewrap"><table className="props"><tbody><tr><th>Website</th><td><a href="https://www.afterquery.com/">afterquery.com/</a></td></tr><tr><th>Headquarters</th><td>San Francisco, California, US</td></tr><tr><th>CEO</th><td>Spencer Mateega, co-founder. Co-founder and CTO: Carlos Georgescu.</td></tr><tr><th>Founded</th><td>February 2025 (YC Winter 2025). It started out building AI agents for finance and pivoted to expert training data.</td></tr><tr><th>Employees</th><td>Not officially disclosed. A recruiting vendor case study says the internal full-time team doubled from 40–45 to 90 between June and September 2026. LinkedIn lists the band 51–200.</td></tr><tr><th>Expert network</th><td>Nearly 100,000 verified practicing professionals across engineering, medicine, law and finance (company)</td></tr><tr><th>Funding / valuation</th><td>$30M Series A at $300M (April 9, 2026), led by Altos Ventures. Forbes reported a $3.2B valuation in September 2026, citing two sources; StockAnalysis lists a $50M Series B at $3.2B.</td></tr></tbody></table></div>
-      <h3>Strategy</h3>
-      <ul><li>Calls itself an applied research lab. It captures expert judgment and step-by-step reasoning in finance, software engineering, law and medicine.</li><li>Differentiator: custom in-house software validates human-generated data, and data is tuned to a 'Goldilocks' difficulty that challenges frontier models without being impossible. It also trains models on its own data internally to prove quality before labs see it.</li><li>Products: SFT data, RL environments built on real APIs, tools and desktops, and domain benchmarks such as FinanceQA, IDE-Bench and Terminal-Bench work.</li><li>Customers named publicly: every leading AI lab (company claim), NVIDIA's Nemotron models, Thinking Machines Lab and Legora.</li><li>Revenue: passed a $100M revenue run rate by April 2026 (company); the co-founder said in July 2026 that recurring revenue was in the 'hundreds of millions' (Forbes).</li></ul></section>
-      <section className="platform card"><h2 id="scale">4. Scale AI (Outlier, Remotasks)</h2>
-      <div className="tablewrap"><table className="props"><tbody><tr><th>Websites</th><td><a href="https://scale.com/">scale.com/</a> · <a href="https://outlier.ai/">outlier.ai/</a> (LLM and RLHF contributor platform) · <a href="https://www.remotasks.com/">remotasks.com/</a> (computer-vision crowd platform)</td></tr><tr><th>Headquarters</th><td>San Francisco, California, US</td></tr><tr><th>CEO</th><td>Francis deSouza (former Google Cloud COO; earlier CEO of Illumina), effective August 10, 2026. He replaced interim CEO Jason Droege, who led after founder Alexandr Wang left for Meta in June 2025. Wang now chairs the board.</td></tr><tr><th>Founded</th><td>2016, by Alexandr Wang and Lucy Guo (YC)</td></tr><tr><th>Employees</th><td>About 1,300 full-time employees in May 2026 (company spokesperson to Forbes, as cited by RevenueMemo); about 1,200 in 2025 (Wikipedia). Cuts of about 200 roles in July 2025 and dozens more in December 2026 were reported.</td></tr><tr><th>Ownership / valuation</th><td>Meta holds a 49% non-voting stake from a $14.3B investment (June 2025) that valued Scale at about $29B. No newer round reported as of December 2026.</td></tr><tr><th>Revenue</th><td>$870M in 2024 (Reuters, via Wikipedia); just under $1B in 2025 (Scale to Forbes, via RevenueMemo)</td></tr></tbody></table></div>
-      <h3>Strategy</h3>
-      <ul><li>Broadest platform of the five: training data and RLHF, model evaluation and red-teaming, and applied AI systems for enterprises and governments, including US defense work.</li><li>Contributor platforms: Remotasks (launched 2017) handles image, video and 3D sensor labeling; Outlier handles generative AI work such as LLM fine-tuning and RLHF with degree-holding and expert contributors. Remotasks' migration page says generative AI tasking is moving to Outlier.</li><li>The Meta deal raised neutrality concerns, and several labs reportedly moved work to rivals such as Mercor and Surge.</li><li>Expanding beyond data: Scale says its applications business is on track to overtake its data business within about 18 months. Launched Scale Labs, a research division, in March 2026, and co-created Humanity's Last Exam.</li><li>Hiring deSouza signals a push toward enterprise AI deployment.</li><li>Labor history: Remotasks faced criticism over low pay, late payments and abrupt country exits (Kenya, Nigeria and Pakistan in 2024). A $12.5M settlement in McKinney v. Scale AI covers California Remotasks and Outlier account holders.</li></ul></section>
-      <section className="platform card"><h2 id="surge">5. Surge AI (surgehq.ai, DataAnnotation)</h2>
-      <div className="tablewrap"><table className="props"><tbody><tr><th>Websites</th><td><a href="https://www.surgehq.ai/">surgehq.ai/</a> (company) · <a href="https://www.dataannotation.tech/">dataannotation.tech/</a> (contributor sign-up)</td></tr><tr><th>Headquarters</th><td>San Francisco, California, US</td></tr><tr><th>CEO</th><td>Edwin Chen, founder and majority owner</td></tr><tr><th>Founded</th><td>2020, by Edwin Chen (former Twitter, Google and Facebook ML engineer)</td></tr><tr><th>Employees</th><td>Not officially disclosed. Third-party estimates: 110 (2025, The Information via Wikipedia), 250 (Contrary Research, September 2026), 462 (Revelio Labs, June 2026), 485 (Crustdata, September 2026).</td></tr><tr><th>Contributor network</th><td>Over 1 million contracted labelers (Reuters, July 2025)</td></tr><tr><th>Funding / valuation</th><td>Bootstrapped with no outside funding as of mid-2025; reported talks for funding at up to $25B in 2025. Forbes cited a $24B valuation 'last year' in December 2026. Revenue $1.2B in 2024 (Bloomberg, via Wikipedia).</td></tr></tbody></table></div>
-      <h3>Strategy</h3>
-      <ul><li>Quality-first supplier of expert-labeled data, SFT, RLHF, evaluations, red-teaming and RL environments to frontier labs. Customers have included OpenAI, Anthropic, Google and Meta.</li><li>DataAnnotation.tech is Surge's contributor platform. Its terms of use name 'Surge Labs, Inc. (d/b/a Surge AI and DataAnnotation.Tech)'. Contributors are screened with job-like assessments.</li><li>Runs labeling through its own in-house tooling and keeps a lean core team relative to revenue.</li><li>Research: helped build early datasets such as WebGPT and GSM8K, and has published more than a dozen benchmarks since 2026, including Riemann-Bench and DAYJOB.</li><li>Legal: a proposed class action filed in May 2025 alleges annotators were misclassified as contractors; no public ruling as of November 2026.</li></ul></section>
+      {comparisonContent.platforms.map((profile) => (
+        <ComparisonProfile key={profile.id} profile={profile} />
+      ))}
 
-      <section className="platform"><h2 id="strategic">Strategic comparison</h2>
-      <div className="tablewrap"><table className="strat"><thead><tr><th>Platform</th><th>Expert sourcing model</th><th>Main differentiator</th><th>Latest reported valuation</th><th>Recent strategic shift</th></tr></thead><tbody><tr><td>Handshake AI</td><td>University and alumni network with verified credentials</td><td>Access to graduate and PhD talent through 1,500+ university partners</td><td>About $3.5B (2022, last reported)</td><td>Career platform refounded around AI data; bought Cleanlab and Uplimit</td></tr><tr><td>Mercor</td><td>Open contractor marketplace screened by AI interviews</td><td>Scale of expert supply and fast matching</td><td>$20B (Nov 2026)</td><td>Moving from labs into enterprise evals and post-training; bought Deeptune</td></tr><tr><td>AfterQuery</td><td>Vetted practicing professionals, managed in-house</td><td>Research-led data with custom validation and internal training checks</td><td>$3.2B (Sep 2026, reported)</td><td>Fast growth; expanding into RL environments and benchmarks</td></tr><tr><td>Scale AI</td><td>Outlier (experts, LLM work) and Remotasks (crowd, vision)</td><td>Full stack: data, evaluation, red-teaming, enterprise and government apps</td><td>$29B (Jun 2025, Meta deal)</td><td>New CEO; applications business growing toward overtaking data</td></tr><tr><td>Surge AI</td><td>DataAnnotation contributors screened by assessments</td><td>Quality focus, in-house tooling, bootstrapped independence</td><td>$24B–$25B (2025, reported)</td><td>Building RL environments and public benchmarks</td></tr></tbody></table></div>
-      <p>Mercor and Handshake compete on the size of their expert networks. AfterQuery and Surge compete on data quality and research credibility. Scale AI is the only one moving decisively into enterprise and government AI applications, and the only one partly owned by a major lab's parent (Meta).</p>
+      <Section className="platform" headingId="strategic" title="Strategic comparison">
+        <DataTable
+          className="strat"
+          headers={["Platform", "Expert sourcing model", "Main differentiator", "Latest reported valuation", "Recent strategic shift"]}
+          rows={comparisonContent.strategic.rows.map((row) => [
+            row.platform,
+            row.sourcing,
+            row.differentiator,
+            row.valuation,
+            row.shift,
+          ])}
+        />
+        <p>{comparisonContent.strategic.summary}</p>
 
-      <section className="changeswrap"><h2 id="changes">Key changes in 2026</h2>
-      <div className="tablewrap"><table className="changes"><thead><tr><th>Area</th><th>What changed</th></tr></thead><tbody><tr><td><strong>Scale AI leadership</strong></td><td>Scale AI replaced interim CEO Jason Droege with Francis deSouza, former Google Cloud COO, effective August 10, 2026. Founder Alexandr Wang, who left for Meta in June 2025, now chairs the board. Reported cuts of dozens of roles in December 2026.</td></tr><tr><td><strong>Funding rounds</strong></td><td>Mercor raised a $750M Series D at a $20B valuation on November 10, 2026, doubling its $10B valuation from October 2025. AfterQuery's valuation was reported at $3.2B in September 2026, up from $300M at its April 2026 Series A.</td></tr><tr><td><strong>Acquisitions</strong></td><td>Handshake acquired Cleanlab (January 2026) and Uplimit (June 2026). Mercor acquired Deeptune (July 2026).</td></tr><tr><td><strong>Mercor customer and security issues</strong></td><td>Forbes reported in December 2026 that Google, one of Mercor's largest customers, had suspended work with it. A March 2026 supply-chain attack via the LiteLLM package reportedly exposed contractor and internal data.</td></tr><tr><td><strong>Research push</strong></td><td>All five expanded public benchmarks and RL environments in 2026, including Mercor's APEX-Agents, Scale Labs (March 2026), Surge AI's benchmark suite and Handshake's ATLAS and VIALS benchmarks.</td></tr></tbody></table></div>
-      </section>
+        <Section className="changeswrap" headingId="changes" title="Key changes in 2026">
+          <DataTable
+            className="changes"
+            headers={["Area", "What changed"]}
+            rows={comparisonContent.changes.map((row) => [<strong key={row.area}>{row.area}</strong>, row.detail])}
+          />
+        </Section>
+      </Section>
 
-      </section>
       <h2 id="caveats">Caveats</h2>
-      <div className="callout"><strong>Headcount figures are inconsistent across sources.</strong> Profile-based trackers such as Crustdata count LinkedIn profiles that list a company, which appears to include contractors. For example, Crustdata shows about 11,900 for Handshake and about 11,100 for Mercor. This report uses company-reported or press-reported full-time figures where available and labels estimates.</div>
-      <ul>
-      <li>AfterQuery's $3.2B valuation comes from unnamed sources cited by Forbes; the company declined to comment.</li>
-      <li>Surge AI does not disclose headcount, funding or recent revenue; its last published revenue figure is for 2024.</li>
-      <li>remotasks.com returned HTTP 403 to automated checks on December 21, 2026. A third-party review from November 2026 reports the site was still live.</li>
-      <li>Network sizes (20M+, 5M+, nearly 100,000, 1M+) are company or press claims and are not comparable: some count registered members, others active contractors.</li>
-      </ul>
+      <div className="callout">
+        <strong>{comparisonContent.caveats.calloutLead}</strong> {comparisonContent.caveats.callout}
+      </div>
+      <BulletList items={comparisonContent.caveats.items} />
 
       <h2 id="refs">References</h2>
-      <div className="tablewrap"><table className="refs refs-table"><thead><tr><th>#</th><th>Title</th><th>Source</th><th>Date</th><th>Link</th></tr></thead><tbody>
-      <tr><td className="num">1</td><td>Handshake AI Program (experts)</td><td>Handshake</td><td></td><td className="url"><a href="https://joinhandshake.com/ai/">https://joinhandshake.com/ai/</a></td></tr>
-      <tr><td className="num">2</td><td>Handshake AI for labs: network stats</td><td>Handshake</td><td></td><td className="url"><a href="https://joinhandshake.com/ai/labs">https://joinhandshake.com/ai/labs</a></td></tr>
-      <tr><td className="num">3</td><td>Introducing Handshake AI</td><td>Handshake blog</td><td></td><td className="url"><a href="https://joinhandshake.com/blog/hai/introducing-handshake-ai/">https://joinhandshake.com/blog/hai/introducing-handshake-ai/</a></td></tr>
-      <tr><td className="num">4</td><td>Handshake (company)</td><td>Wikipedia</td><td></td><td className="url"><a href="https://en.wikipedia.org/wiki/Handshake_(company)">https://en.wikipedia.org/wiki/Handshake_(company)</a></td></tr>
-      <tr><td className="num">5</td><td>Garrett Lord, TIME100 AI 2026</td><td>TIME</td><td>Aug 27, 2026</td><td className="url"><a href="https://time.com/collection/time100-ai/2026/garrett-lord/">https://time.com/collection/time100-ai/2026/garrett-lord/</a></td></tr>
-      <tr><td className="num">6</td><td>Handshake's CEO declares 'refounding' with 15% layoff</td><td>Upstarts Media</td><td></td><td className="url"><a href="https://www.upstartsmedia.com/p/handshake-refounding-layoff-ai">https://www.upstartsmedia.com/p/handshake-refounding-layoff-ai</a></td></tr>
-      <tr><td className="num">7</td><td>Handshake revenue, valuation and funding</td><td>Sacra</td><td></td><td className="url"><a href="https://sacra.com/c/handshake/">https://sacra.com/c/handshake/</a></td></tr>
-      <tr><td className="num">8</td><td>Mercor Series D announcement</td><td>Mercor</td><td>Nov 10, 2026</td><td className="url"><a href="https://www.mercor.com/blog/series-d/">https://www.mercor.com/blog/series-d/</a></td></tr>
-      <tr><td className="num">9</td><td>Mercor</td><td>Wikipedia</td><td></td><td className="url"><a href="https://en.wikipedia.org/wiki/Mercor">https://en.wikipedia.org/wiki/Mercor</a></td></tr>
-      <tr><td className="num">10</td><td>Mercor revenue, valuation and funding</td><td>Sacra</td><td></td><td className="url"><a href="https://sacra.com/c/mercor/">https://sacra.com/c/mercor/</a></td></tr>
-      <tr><td className="num">11</td><td>AfterQuery Series A announcement</td><td>AfterQuery blog</td><td>Apr 9, 2026</td><td className="url"><a href="https://www.afterquery.com/blog/human-expertise-reimagined">https://www.afterquery.com/blog/human-expertise-reimagined</a></td></tr>
-      <tr><td className="num">12</td><td>AfterQuery company profile</td><td>Y Combinator</td><td></td><td className="url"><a href="https://www.ycombinator.com/companies/afterquery">https://www.ycombinator.com/companies/afterquery</a></td></tr>
-      <tr><td className="num">13</td><td>AfterQuery becomes YC's fastest unicorn at $3.2B</td><td>Forbes</td><td>Sep 1, 2026</td><td className="url"><a href="https://www.forbes.com/sites/annatong/2026/09/01/afterquery-becomes-ycs-fastest-unicorn-at-32-billion/">https://www.forbes.com/sites/annatong/2026/09/01/afterquery-becomes-ycs-fastest-unicorn-at-32-billion/</a></td></tr>
-      <tr><td className="num">14</td><td>AfterQuery revenue, valuation and funding</td><td>Sacra</td><td></td><td className="url"><a href="https://sacra.com/c/afterquery/">https://sacra.com/c/afterquery/</a></td></tr>
-      <tr><td className="num">15</td><td>AfterQuery doubled its internal team</td><td>Wrangle</td><td></td><td className="url"><a href="https://wrangle.ai/blogs/how-afterquery-doubled-its-internal-team-with-wrangle">https://wrangle.ai/blogs/how-afterquery-doubled-its-internal-team-with-wrangle</a></td></tr>
-      <tr><td className="num">16</td><td>About Scale AI</td><td>Scale AI</td><td></td><td className="url"><a href="https://scale.com/about">https://scale.com/about</a></td></tr>
-      <tr><td className="num">17</td><td>Scale AI</td><td>Wikipedia</td><td></td><td className="url"><a href="https://en.wikipedia.org/wiki/Scale_AI">https://en.wikipedia.org/wiki/Scale_AI</a></td></tr>
-      <tr><td className="num">18</td><td>Scale AI hires Francis deSouza as new CEO</td><td>Axios</td><td>Jul 30, 2026</td><td className="url"><a href="https://www.axios.com/2026/07/30/scale-ai-google-cloud-coo-francis-desouza">https://www.axios.com/2026/07/30/scale-ai-google-cloud-coo-francis-desouza</a></td></tr>
-      <tr><td className="num">19</td><td>Who owns Scale AI?</td><td>RevenueMemo</td><td></td><td className="url"><a href="https://www.revenuememo.com/p/who-owns-scale-ai">https://www.revenuememo.com/p/who-owns-scale-ai</a></td></tr>
-      <tr><td className="num">20</td><td>Remotasks status and Outlier move</td><td>AI Data Labeling Companies</td><td>Nov 21, 2026</td><td className="url"><a href="https://aidatalabelingcompanies.com/companies/remotasks">https://aidatalabelingcompanies.com/companies/remotasks</a></td></tr>
-      <tr><td className="num">21</td><td>About Surge AI</td><td>Surge AI</td><td></td><td className="url"><a href="https://www.surgehq.ai/about">https://www.surgehq.ai/about</a></td></tr>
-      <tr><td className="num">22</td><td>Surge AI</td><td>Wikipedia</td><td></td><td className="url"><a href="https://en.wikipedia.org/wiki/Surge_AI">https://en.wikipedia.org/wiki/Surge_AI</a></td></tr>
-      <tr><td className="num">23</td><td>Surge AI business breakdown</td><td>Contrary Research</td><td>Sep 1, 2026</td><td className="url"><a href="https://research.contrary.com/company/surge-ai/quick-facts">https://research.contrary.com/company/surge-ai/quick-facts</a></td></tr>
-      <tr><td className="num">24</td><td>DataAnnotation.tech Terms of Use (names Surge Labs, Inc.)</td><td>DataAnnotation</td><td>Nov 13, 2026</td><td className="url"><a href="https://app.dataannotation.tech/terms-of-use">https://app.dataannotation.tech/terms-of-use</a></td></tr>
-      </tbody></table></div>
-      <p className="footer-note">Researched December 21, 2026. Figures are as reported by the cited sources on the dates given. Links were checked on December 21, 2026.</p>
-      <p className="backlink" style={{ marginTop: "18px" }}><a href="/">← Back to the US platforms directory</a></p>
-      </main>
-    </>
+      <DataTable
+        className="refs refs-table"
+        headers={["#", "Title", "Source", "Date", "Link"]}
+        cellClassNames={["num", undefined, undefined, undefined, "url"]}
+        rows={comparisonContent.references.map((row) => [
+          row.number,
+          row.title,
+          row.source,
+          row.date,
+          <a key={row.number} href={row.href}>
+            {row.label}
+          </a>,
+        ])}
+      />
+      <p className="footer-note">{comparisonContent.footer}</p>
+      <p className="backlink" style={{ marginTop: "18px" }}>
+        <a href="/">← Back to the US platforms directory</a>
+      </p>
+    </main>
   );
 }
