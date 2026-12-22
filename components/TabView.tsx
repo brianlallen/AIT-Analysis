@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { MobilePageMenu } from "@/components/MobilePageMenu";
 import { SiteNav } from "@/components/SiteNav";
 import { scrollActivePanel, scrollToCurrentHash } from "@/lib/scrollToHash";
 
@@ -98,6 +99,7 @@ export function TabView({ current, header, tabs, label, mainClassName }: TabView
             </button>
           ))}
         </div>
+        <MobilePageMenu current={current} />
       </div>
       <aside className="site-sidebar">
         <SiteNav current={current} />
