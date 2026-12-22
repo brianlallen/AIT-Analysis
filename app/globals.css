@@ -117,10 +117,6 @@ a:hover { text-decoration: underline; }
   display: flex;
   flex-direction: column;
   gap: 6px;
-  border: 1px solid rgba(255,255,255,0.16);
-  border-radius: 18px;
-  padding: 6px;
-  background: rgba(255,255,255,0.08);
 }
 .site-nav a {
   color: #e8eefc;
@@ -364,7 +360,6 @@ h1 .names { display: block; margin-top: 6px; font-size: 0.62em; color: #d7e2f5; 
   .site-nav {
     flex-direction: row;
     flex-wrap: wrap;
-    border-radius: 16px;
   }
   .site-nav a {
     flex: 1 1 160px;
