@@ -334,12 +334,12 @@ a:hover { text-decoration: underline; }
   font-weight: 650;
 }
 .site-nav-sub a.focus-platform {
-  color: #e2e8f0;
+  color: var(--text);
   font-weight: 600;
   font-size: 13.5px;
 }
 .site-nav-sub a.focus-platform:hover {
-  color: #fff;
+  color: var(--accent);
 }
 .site-nav-divider {
   height: 1px;
